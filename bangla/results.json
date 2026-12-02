@@ -4,7 +4,7 @@
   "subject": "Bengali (10)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 230,
-  "loaded": 220,
+  "loaded": 230,
   "sample": false,
   "generated": "2026-12-02",
   "source": "result.nu.ac.bd"
@@ -9631,6 +9631,212 @@
      "grade": "C+"
     }
    ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 221,
+   "roll": "5054054",
+   "reg": "23210048633",
+   "name": "MD. NOYON SIKDER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.42,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211001",
+     "grade": "B-"
+    },
+    {
+     "code": "211003",
+     "grade": "D"
+    },
+    {
+     "code": "211007",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 222,
+   "roll": "5054055",
+   "reg": "23210048635",
+   "name": "SHAHRIAR NAFIS",
+   "session": "2023-24/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 223,
+   "roll": "5054056",
+   "reg": "23210048637",
+   "name": "MD. NAYEEM HOSSAIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": null,
+   "partial": true,
+   "failed": [
+    "211001",
+    "211003"
+   ],
+   "grades": [
+    {
+     "code": "211001",
+     "grade": "Fail"
+    },
+    {
+     "code": "211003",
+     "grade": "Fail"
+    },
+    {
+     "code": "211005",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 224,
+   "roll": "5054057",
+   "reg": "23210048639",
+   "name": "SHARMIN AKTER",
+   "session": "2023-24/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 225,
+   "roll": "5054058",
+   "reg": "23210048642",
+   "name": "NASRIN AKTER TASPEYA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211001",
+     "grade": "B+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 226,
+   "roll": "5054059",
+   "reg": "23210048645",
+   "name": "AKASH MONDAL",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211003",
+     "grade": "B-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 227,
+   "roll": "5054060",
+   "reg": "23210048651",
+   "name": "MST.SUNJIDA ISLAM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211003",
+     "grade": "A-"
+    },
+    {
+     "code": "211005",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 228,
+   "roll": "5054061",
+   "reg": "23210048653",
+   "name": "MARIA ISLAM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211003",
+     "grade": "C+"
+    },
+    {
+     "code": "211005",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 229,
+   "roll": "5054062",
+   "reg": "23210048654",
+   "name": "MD. RIDOY HOSSAIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211001",
+     "grade": "C+"
+    },
+    {
+     "code": "211003",
+     "grade": "D"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 230,
+   "roll": "5418583",
+   "reg": "22210049698",
+   "name": "MD. RAQIBUL ISLAM",
+   "session": "2022-23/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
    "notes": "IMP - improvement papers only; status not shown on sheet",
    "error": ""
   }
