@@ -4,7 +4,7 @@
   "subject": "Accounting (25)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 580,
-  "loaded": 460,
+  "loaded": 480,
   "sample": false,
   "generated": "2026-12-02",
   "source": "result.nu.ac.bd"
@@ -21618,6 +21618,443 @@
    "partial": true,
    "failed": [],
    "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 461,
+   "roll": "5058039",
+   "reg": "23225051650",
+   "name": "MST. MORIUM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "D"
+    },
+    {
+     "code": "212507",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 462,
+   "roll": "5058040",
+   "reg": "23225051652",
+   "name": "MD. SHAKIB HOSSAIN",
+   "session": "2023-24/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 463,
+   "roll": "5058041",
+   "reg": "23225051653",
+   "name": "MD. MARUF UDDIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "C"
+    },
+    {
+     "code": "212509",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 464,
+   "roll": "5058042",
+   "reg": "23225051654",
+   "name": "MST. JANNAT AKTER",
+   "session": "2023-24/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 465,
+   "roll": "5058043",
+   "reg": "23225051655",
+   "name": "MD.ANAMUL HAQUE",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212501",
+     "grade": "C+"
+    },
+    {
+     "code": "212505",
+     "grade": "C+"
+    },
+    {
+     "code": "212507",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 466,
+   "roll": "5058044",
+   "reg": "23225051656",
+   "name": "MST FAHIMA AKTER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "B-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 467,
+   "roll": "5058045",
+   "reg": "23225051659",
+   "name": "SANJIDA ISRAT OTHI",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 1.12,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    },
+    {
+     "code": "212505",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 468,
+   "roll": "5058046",
+   "reg": "23225051662",
+   "name": "REFAT AMIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 469,
+   "roll": "5058047",
+   "reg": "23225051672",
+   "name": "MD. SIAM GAZI",
+   "session": "2023-24/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 470,
+   "roll": "5058048",
+   "reg": "23225051679",
+   "name": "ISRAT JAHAN EVA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212507",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 471,
+   "roll": "5058049",
+   "reg": "23225051680",
+   "name": "MD.AL AMIN SIKDER SHAGOR",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.38,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "C"
+    },
+    {
+     "code": "212507",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 472,
+   "roll": "5058050",
+   "reg": "23225051684",
+   "name": "SUMI AKTHER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "Absent"
+    },
+    {
+     "code": "212507",
+     "grade": "Absent"
+    },
+    {
+     "code": "212509",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 473,
+   "roll": "5058051",
+   "reg": "23225051685",
+   "name": "JAYA SIKDER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 1.58,
+   "partial": true,
+   "failed": [
+    "212505"
+   ],
+   "grades": [
+    {
+     "code": "211501",
+     "grade": "C"
+    },
+    {
+     "code": "212505",
+     "grade": "Fail"
+    },
+    {
+     "code": "212507",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 474,
+   "roll": "5058052",
+   "reg": "23225051687",
+   "name": "MITU GHARAMI",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.62,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "C+"
+    },
+    {
+     "code": "212507",
+     "grade": "B-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 475,
+   "roll": "5058053",
+   "reg": "23225051688",
+   "name": "MST.SANZEDA TAJBE",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "C+"
+    },
+    {
+     "code": "212507",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 476,
+   "roll": "5058054",
+   "reg": "23225051689",
+   "name": "SAGOR DEBNATH HRIDOY",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 1.12,
+   "partial": true,
+   "failed": [
+    "212507"
+   ],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "C"
+    },
+    {
+     "code": "212507",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 477,
+   "roll": "5058055",
+   "reg": "23225051691",
+   "name": "PORNA SAHA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 1.42,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "211501",
+     "grade": "D"
+    },
+    {
+     "code": "212503",
+     "grade": "Fail"
+    },
+    {
+     "code": "212507",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 478,
+   "roll": "5058056",
+   "reg": "23225051693",
+   "name": "SARA BINTE SARWAR",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212507",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 479,
+   "roll": "5058057",
+   "reg": "23225051695",
+   "name": "SOWROVE HOWLADER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "C+"
+    },
+    {
+     "code": "212507",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 480,
+   "roll": "5058058",
+   "reg": "23225051697",
+   "name": "MD. ROBIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "B-"
+    }
+   ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
    "error": ""
   }
