@@ -4,7 +4,7 @@
   "subject": "Accounting (25)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 580,
-  "loaded": 380,
+  "loaded": 400,
   "sample": false,
   "generated": "2026-12-02",
   "source": "result.nu.ac.bd"
@@ -19910,6 +19910,415 @@
     {
      "code": "212501",
      "grade": "A-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 381,
+   "roll": "5057959",
+   "reg": "21225052365",
+   "name": "SAJIB ROY",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212507",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 382,
+   "roll": "5057960",
+   "reg": "21225052370",
+   "name": "MD. NAZMUL",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212509"
+   ],
+   "grades": [
+    {
+     "code": "212509",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 383,
+   "roll": "5057961",
+   "reg": "21225052379",
+   "name": "MD. TOUKIR AHMED",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 384,
+   "roll": "5057962",
+   "reg": "21225052413",
+   "name": "MD. RAKIB",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 385,
+   "roll": "5057963",
+   "reg": "21225052435",
+   "name": "TUSHAR MITRA",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 1.0,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212501",
+     "grade": "D"
+    },
+    {
+     "code": "212503",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 386,
+   "roll": "5057964",
+   "reg": "21225052454",
+   "name": "BIPLOB CHANDRA DEBNATH",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212505",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 387,
+   "roll": "5057965",
+   "reg": "21225052505",
+   "name": "SHAHRIN JAHAN",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 388,
+   "roll": "5057966",
+   "reg": "21225052516",
+   "name": "RAIHAN BIN ISLAM",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 2.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "D"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 389,
+   "roll": "5057967",
+   "reg": "21225052559",
+   "name": "APURBO BOSE",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 2.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212507",
+     "grade": "D"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 390,
+   "roll": "5057968",
+   "reg": "21225052588",
+   "name": "MD. RIAD",
+   "session": "2021-22/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 391,
+   "roll": "5057969",
+   "reg": "21225052597",
+   "name": "SHAKHAWAT AMIN MUNSHI",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 392,
+   "roll": "5057970",
+   "reg": "21225052611",
+   "name": "MD. KAOWCHER HOSEN",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 1.12,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    },
+    {
+     "code": "212505",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 393,
+   "roll": "5057971",
+   "reg": "21225052622",
+   "name": "SABBIR HASAN RIFAT",
+   "session": "2021-22/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 394,
+   "roll": "5057972",
+   "reg": "21225052623",
+   "name": "SUJAN CHOWDHURI",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 395,
+   "roll": "5057973",
+   "reg": "21225052736",
+   "name": "SARON SAHA",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 396,
+   "roll": "5057974",
+   "reg": "21225052744",
+   "name": "MD.ROBIUL MIA",
+   "session": "2021-22/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 397,
+   "roll": "5057975",
+   "reg": "22225052634",
+   "name": "TAHOMED ISLAM",
+   "session": "2022-23/IMP",
+   "result": "Not shown",
+   "gpa": 1.25,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
+    },
+    {
+     "code": "212509",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 398,
+   "roll": "5057976",
+   "reg": "22225052650",
+   "name": "SHOVEN HELDER",
+   "session": "2022-23/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212501",
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212501",
+     "grade": "Fail"
+    },
+    {
+     "code": "212503",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 399,
+   "roll": "5057977",
+   "reg": "22225052651",
+   "name": "MD.RABBI KHAN",
+   "session": "2022-23/IMP",
+   "result": "Not shown",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212501",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 400,
+   "roll": "5057978",
+   "reg": "22225052671",
+   "name": "MD.HREDOY HAWLADER",
+   "session": "2022-23/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212503"
+   ],
+   "grades": [
+    {
+     "code": "212503",
+     "grade": "Fail"
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
