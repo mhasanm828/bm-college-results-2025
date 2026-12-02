@@ -1,15 +1,17 @@
 {
  "meta": {
-  "sample": false,
+  "exam": "Honours Part-1 Examination 2025",
   "subject": "Marketing (23)",
   "college": "Govt. B.M. College, Barishal (1101)",
-  "exam": "Honours Part-1 Examination 2025",
-  "total_expected": 189,
-  "total_loaded": 189,
-  "generated_at": "2026-12-02 14:44 UTC"
+  "total": 189,
+  "loaded": 189,
+  "sample": false,
+  "generated": "2026-12-02",
+  "source": "result.nu.ac.bd"
  },
  "students": [
   {
+   "sl": 1,
    "roll": "5057157",
    "reg": "24223043888",
    "name": "PRINCE MAHAMUD",
@@ -60,9 +62,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 2,
    "roll": "5057158",
    "reg": "24223043889",
    "name": "MD. NAZMUL ISLAM",
@@ -110,9 +113,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 3,
    "roll": "5057159",
    "reg": "24223043890",
    "name": "MD. SAROF UDDIN FAHIM",
@@ -164,9 +168,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 4,
    "roll": "5057160",
    "reg": "24223043891",
    "name": "MUSHFIK AMMAN",
@@ -214,9 +219,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 5,
    "roll": "5057161",
    "reg": "24223043892",
    "name": "SAIKAT BISWAS CHANCHAL",
@@ -268,9 +274,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 6,
    "roll": "5057162",
    "reg": "24223043894",
    "name": "NAIMA AKTER",
@@ -318,9 +325,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 7,
    "roll": "5057163",
    "reg": "24223043895",
    "name": "MD. FARDIN HASSAN OVI",
@@ -368,9 +376,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 8,
    "roll": "5057164",
    "reg": "24223043896",
    "name": "SARIA AKTER",
@@ -420,9 +429,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 9,
    "roll": "5057165",
    "reg": "24223043898",
    "name": "PRASENJIT ROY",
@@ -474,9 +484,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 10,
    "roll": "5057166",
    "reg": "24223043899",
    "name": "MD. MAHIR FAISAL",
@@ -526,9 +537,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 11,
    "roll": "5057167",
    "reg": "24223043900",
    "name": "SYED MAHIDUL ISLAM",
@@ -578,9 +590,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 12,
    "roll": "5057168",
    "reg": "24223043902",
    "name": "RADONE RAFSUN ANJUM",
@@ -631,9 +644,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 13,
    "roll": "5057169",
    "reg": "24223043903",
    "name": "PRITI RANI SHINGHA",
@@ -683,9 +697,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 14,
    "roll": "5057170",
    "reg": "24223043905",
    "name": "MD. AL-MUBIN",
@@ -735,9 +750,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 15,
    "roll": "5057171",
    "reg": "24223043906",
    "name": "KAZI ARAFAT",
@@ -789,9 +805,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 16,
    "roll": "5057172",
    "reg": "24223043908",
    "name": "SAMIRA ISLAM",
@@ -841,9 +858,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 17,
    "roll": "5057173",
    "reg": "24223043909",
    "name": "MUNIRA TABASSUM",
@@ -893,9 +911,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 18,
    "roll": "5057174",
    "reg": "24223043910",
    "name": "MD. SAIFUL ISLAM",
@@ -945,9 +964,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 19,
    "roll": "5057175",
    "reg": "24223043913",
    "name": "ABID HASAN",
@@ -1003,9 +1023,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 20,
    "roll": "5057176",
    "reg": "24223043915",
    "name": "TANMOY MANDOL",
@@ -1058,9 +1079,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 21,
    "roll": "5057177",
    "reg": "24223043916",
    "name": "NUSRAT JAHAN",
@@ -1111,9 +1133,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 22,
    "roll": "5057178",
    "reg": "24223043917",
    "name": "AFIFA AKTER",
@@ -1164,9 +1187,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 23,
    "roll": "5057179",
    "reg": "24223043919",
    "name": "PUSHPITA IBRAHIM ACHOL",
@@ -1218,9 +1242,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 24,
    "roll": "5057180",
    "reg": "24223043921",
    "name": "MD. TAMIM HOSEN",
@@ -1270,9 +1295,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 25,
    "roll": "5057181",
    "reg": "24223043922",
    "name": "AYESHA SIDDIKA",
@@ -1325,9 +1351,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 26,
    "roll": "5057182",
    "reg": "24223043923",
    "name": "UDDIP DATTO",
@@ -1381,9 +1408,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 27,
    "roll": "5057183",
    "reg": "24223043924",
    "name": "MST. SINTHEA",
@@ -1431,9 +1459,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 28,
    "roll": "5057184",
    "reg": "24223043925",
    "name": "MD. ABIRUL ISLAM ALAM",
@@ -1487,9 +1516,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 29,
    "roll": "5057185",
    "reg": "24223043926",
    "name": "SHUVO KUMAR SIKDER",
@@ -1539,9 +1569,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 30,
    "roll": "5057186",
    "reg": "24223043928",
    "name": "MAHATHIR KHAN SALMAN",
@@ -1592,9 +1623,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 31,
    "roll": "5057187",
    "reg": "24223043929",
    "name": "ANJALI MONDOL",
@@ -1644,9 +1676,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 32,
    "roll": "5057188",
    "reg": "24223043930",
    "name": "MD. TASIN ISLAM ABIR",
@@ -1696,9 +1729,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 33,
    "roll": "5057189",
    "reg": "24223043931",
    "name": "REDOAN HOSSAIN RAHAT",
@@ -1750,9 +1784,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 34,
    "roll": "5057190",
    "reg": "24223043932",
    "name": "MD. ISHTIAK RAHMAN RABBI",
@@ -1803,9 +1838,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 35,
    "roll": "5057191",
    "reg": "24223043933",
    "name": "ABIDA SULTANA MIM",
@@ -1855,9 +1891,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 36,
    "roll": "5057192",
    "reg": "24223043934",
    "name": "RIYA MONI AKTER",
@@ -1905,9 +1942,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 37,
    "roll": "5057193",
    "reg": "24223043935",
    "name": "SWADHIN PAUL",
@@ -1961,9 +1999,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 38,
    "roll": "5057194",
    "reg": "24223043937",
    "name": "AKASH HOSSAIN",
@@ -2014,9 +2053,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 39,
    "roll": "5057195",
    "reg": "24223043938",
    "name": "SADIA AKTER",
@@ -2067,9 +2107,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 40,
    "roll": "5057196",
    "reg": "24223043940",
    "name": "SORNA AKTER",
@@ -2120,9 +2161,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 41,
    "roll": "5057197",
    "reg": "24223043941",
    "name": "MST. MITU",
@@ -2172,9 +2214,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 42,
    "roll": "5057198",
    "reg": "24223043942",
    "name": "MST. SRABONI",
@@ -2225,9 +2268,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 43,
    "roll": "5057199",
    "reg": "24223043943",
    "name": "MD. IMTIAJ AHAMMED RAFIL",
@@ -2275,9 +2319,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 44,
    "roll": "5057200",
    "reg": "24223043944",
    "name": "AMITH HOSSEN SEAM",
@@ -2330,9 +2375,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 45,
    "roll": "5057201",
    "reg": "24223043945",
    "name": "MD. HRIDOY HOSSAIN",
@@ -2385,9 +2431,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 46,
    "roll": "5057202",
    "reg": "24223043946",
    "name": "MD. SAKIB HOSSEN",
@@ -2440,9 +2487,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 47,
    "roll": "5057203",
    "reg": "24223043947",
    "name": "MD. BORHAN UDDIN RABBI",
@@ -2492,9 +2540,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 48,
    "roll": "5057204",
    "reg": "24223043948",
    "name": "MD. TAMJID HOWLADER",
@@ -2544,9 +2593,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 49,
    "roll": "5057205",
    "reg": "24223043949",
    "name": "TAJIN",
@@ -2597,9 +2647,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 50,
    "roll": "5057206",
    "reg": "24223043950",
    "name": "RUBINA",
@@ -2651,9 +2702,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 51,
    "roll": "5057207",
    "reg": "24223043951",
    "name": "SUPTO KARMAKER",
@@ -2703,9 +2755,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 52,
    "roll": "5057208",
    "reg": "24223043952",
    "name": "NELA PAL",
@@ -2755,9 +2808,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 53,
    "roll": "5057209",
    "reg": "24223043953",
    "name": "AMIT DAS",
@@ -2809,9 +2863,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 54,
    "roll": "5057210",
    "reg": "24223043954",
    "name": "MURAD JAMADDER",
@@ -2863,9 +2918,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 55,
    "roll": "5057211",
    "reg": "24223043955",
    "name": "NAFUI AKTER ROSNI",
@@ -2913,9 +2969,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 56,
    "roll": "5057212",
    "reg": "24223043956",
    "name": "NEAMUL HOSSAIN NAHID",
@@ -2966,9 +3023,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 57,
    "roll": "5057213",
    "reg": "24223043957",
    "name": "MST.SUMAIA JAMAN ALIN",
@@ -3016,9 +3074,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 58,
    "roll": "5057214",
    "reg": "24223043958",
    "name": "TANHA AKTER",
@@ -3068,9 +3127,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 59,
    "roll": "5057215",
    "reg": "24223043959",
    "name": "MST.LAMIA",
@@ -3120,9 +3180,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 60,
    "roll": "5057216",
    "reg": "24223043960",
    "name": "MD. SHAHIDUL ISLAM SOAD",
@@ -3170,9 +3231,10 @@
     }
    ],
    "notes": "Absent: 8211571,8212351,8212353,8212355,8212357,8212359,8212361,8216651,8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 61,
    "roll": "5057217",
    "reg": "24223043961",
    "name": "SABBIR HOSSAIN",
@@ -3226,9 +3288,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 62,
    "roll": "5057218",
    "reg": "24223043962",
    "name": "SANJEDA KHANAM",
@@ -3278,9 +3341,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 63,
    "roll": "5057219",
    "reg": "24223043965",
    "name": "SANJIDA AKTER RIPTI",
@@ -3331,9 +3395,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 64,
    "roll": "5057220",
    "reg": "24223043966",
    "name": "MD. SABBIR HOWLADER",
@@ -3384,9 +3449,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 65,
    "roll": "5057221",
    "reg": "24223043968",
    "name": "GOPAL SAHA",
@@ -3439,9 +3505,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 66,
    "roll": "5057222",
    "reg": "24223043969",
    "name": "JERIN AKTER",
@@ -3491,9 +3558,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 67,
    "roll": "5057223",
    "reg": "24223043970",
    "name": "MD. RAKIBUL ISLAM",
@@ -3548,9 +3616,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 68,
    "roll": "5057224",
    "reg": "24223043972",
    "name": "ARIFA AKTER",
@@ -3601,9 +3670,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 69,
    "roll": "5057225",
    "reg": "24223043973",
    "name": "MD. RIFAT HOSSAIN",
@@ -3653,9 +3723,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 70,
    "roll": "5057226",
    "reg": "24223043974",
    "name": "MD. OMAR SANAN",
@@ -3707,9 +3778,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 71,
    "roll": "5057227",
    "reg": "24223043977",
    "name": "LAMIA AKTHER SUME",
@@ -3759,9 +3831,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 72,
    "roll": "5057228",
    "reg": "24223043978",
    "name": "NADIM",
@@ -3812,9 +3885,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 73,
    "roll": "5057229",
    "reg": "24223043979",
    "name": "MD. RIAT FAKIR",
@@ -3862,9 +3936,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 74,
    "roll": "5057230",
    "reg": "24223043982",
    "name": "PURNIMA RANI SHIL",
@@ -3912,9 +3987,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 75,
    "roll": "5057231",
    "reg": "24223043983",
    "name": "MUSFIQUR RAHMAN",
@@ -3965,9 +4041,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 76,
    "roll": "5057232",
    "reg": "24223043984",
    "name": "MD. MAINUL ISLAM LIMON",
@@ -4018,9 +4095,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 77,
    "roll": "5057233",
    "reg": "24223043985",
    "name": "MUSFIQUR RAHMAN",
@@ -4072,9 +4150,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 78,
    "roll": "5057234",
    "reg": "24223043987",
    "name": "MD. ALAMIN",
@@ -4126,9 +4205,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 79,
    "roll": "5057235",
    "reg": "24223043988",
    "name": "HAFIJUL ISLAM SAZAL",
@@ -4179,9 +4259,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 80,
    "roll": "5057236",
    "reg": "24223043990",
    "name": "MST. MUNIA JAMAN",
@@ -4232,9 +4313,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 81,
    "roll": "5057237",
    "reg": "24223043991",
    "name": "TANVIR PASHARY",
@@ -4285,9 +4367,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 82,
    "roll": "5057238",
    "reg": "24223043992",
    "name": "MD. ABDUL KAIUM TALUKDER",
@@ -4338,9 +4421,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 83,
    "roll": "5057239",
    "reg": "24223043994",
    "name": "NAYON HOSSAIN",
@@ -4391,9 +4475,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 84,
    "roll": "5057240",
    "reg": "24223043995",
    "name": "DHRUBOJIT ADHIKARI",
@@ -4441,9 +4526,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 85,
    "roll": "5057241",
    "reg": "24223043996",
    "name": "SUMAYIA AKTER NUR",
@@ -4494,9 +4580,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 86,
    "roll": "5057242",
    "reg": "24223043997",
    "name": "RIFAT HOSSAIN",
@@ -4548,9 +4635,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 87,
    "roll": "5057243",
    "reg": "24223043999",
    "name": "SHIHAB AHMED SHIMUL",
@@ -4601,9 +4689,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 88,
    "roll": "5057244",
    "reg": "24223044000",
    "name": "SHATHE AKTER",
@@ -4653,9 +4742,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 89,
    "roll": "5057245",
    "reg": "24223044001",
    "name": "MAHADI HASAN MAHIM GAZI",
@@ -4706,9 +4796,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 90,
    "roll": "5057246",
    "reg": "24223044003",
    "name": "MD. TAREK GAZI",
@@ -4759,9 +4850,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 91,
    "roll": "5057247",
    "reg": "24223044004",
    "name": "KEFAYA SAON ORNI",
@@ -4811,9 +4903,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 92,
    "roll": "5057248",
    "reg": "24223044006",
    "name": "ABDUR RAHMAN BASHED",
@@ -4863,9 +4956,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 93,
    "roll": "5057249",
    "reg": "24223044007",
    "name": "MOIN HOWLADER",
@@ -4917,9 +5011,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 94,
    "roll": "5057250",
    "reg": "24223044008",
    "name": "MD SAKIL HOSSEN",
@@ -4970,9 +5065,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 95,
    "roll": "5057251",
    "reg": "24223044009",
    "name": "MD.SABBIR KHAN",
@@ -5024,9 +5120,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 96,
    "roll": "5057252",
    "reg": "24223044010",
    "name": "NAIEF",
@@ -5076,9 +5173,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 97,
    "roll": "5057253",
    "reg": "24223044011",
    "name": "LAMIA",
@@ -5129,9 +5227,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 98,
    "roll": "5057254",
    "reg": "24223044012",
    "name": "MD. HASIB HOWLADER",
@@ -5184,9 +5283,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 99,
    "roll": "5057255",
    "reg": "24223044013",
    "name": "LAMIA ISLAM",
@@ -5236,9 +5336,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 100,
    "roll": "5057256",
    "reg": "24223044014",
    "name": "MD. TAWHIDUL ISLAM",
@@ -5290,9 +5391,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 101,
    "roll": "5057257",
    "reg": "24223044015",
    "name": "SHAMSUN NAHAR MUKTA",
@@ -5343,9 +5445,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 102,
    "roll": "5057258",
    "reg": "24223044019",
    "name": "MD. TOWFIK HOSSAIN",
@@ -5395,9 +5498,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 103,
    "roll": "5057259",
    "reg": "24223044020",
    "name": "MD. ABU KHALID",
@@ -5449,9 +5553,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 104,
    "roll": "5057260",
    "reg": "24223044021",
    "name": "SURAIYA RAHMAN SAKIBA",
@@ -5502,9 +5607,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 105,
    "roll": "5057261",
    "reg": "24223044022",
    "name": "JANNATUL FARDUSH",
@@ -5556,9 +5662,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 106,
    "roll": "5057262",
    "reg": "24223044023",
    "name": "MD. RIFATUL ISLAM",
@@ -5610,9 +5717,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 107,
    "roll": "5057263",
    "reg": "24223044024",
    "name": "MD. ZIHADUL ISLAM",
@@ -5662,9 +5770,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 108,
    "roll": "5057264",
    "reg": "24223044025",
    "name": "MD. SHEZAD",
@@ -5717,9 +5826,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 109,
    "roll": "5057265",
    "reg": "24223044027",
    "name": "PARTHA MITRA",
@@ -5771,9 +5881,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 110,
    "roll": "5057266",
    "reg": "24223044028",
    "name": "MD. MAYEZ AHMMED",
@@ -5824,9 +5935,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 111,
    "roll": "5057267",
    "reg": "24223044029",
    "name": "RAIHAN",
@@ -5879,9 +5991,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 112,
    "roll": "5057268",
    "reg": "24223044030",
    "name": "LAMIA AKTER MIM",
@@ -5933,9 +6046,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 113,
    "roll": "5057269",
    "reg": "24223044032",
    "name": "AYSHA AKTER ASA",
@@ -5992,9 +6106,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 114,
    "roll": "5057270",
    "reg": "24223044033",
    "name": "MARIA AKTER",
@@ -6044,9 +6159,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 115,
    "roll": "5057271",
    "reg": "24223044034",
    "name": "CHAD SAHA",
@@ -6096,9 +6212,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 116,
    "roll": "5057272",
    "reg": "24223044035",
    "name": "JANNAT ARA MIM",
@@ -6146,9 +6263,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 117,
    "roll": "5057273",
    "reg": "24223044038",
    "name": "SAFIM SHARIF",
@@ -6200,9 +6318,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 118,
    "roll": "5057274",
    "reg": "24223044039",
    "name": "SADIA AFRIN MUMU",
@@ -6252,9 +6371,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 119,
    "roll": "5057275",
    "reg": "24223044040",
    "name": "SUBIR BISWAS",
@@ -6304,9 +6424,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 120,
    "roll": "5057276",
    "reg": "24223044042",
    "name": "MD.ABDULLAH",
@@ -6357,9 +6478,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 121,
    "roll": "5057277",
    "reg": "22223052420",
    "name": "MOSAMMAT ANITA",
@@ -6409,9 +6531,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 122,
    "roll": "5057278",
    "reg": "23223051238",
    "name": "MD.SOJIB MIA",
@@ -6461,9 +6584,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 123,
    "roll": "5057279",
    "reg": "23223051312",
    "name": "JANNAT KHANOM",
@@ -6474,9 +6598,10 @@
    "failed": [],
    "grades": [],
    "notes": "status Reported; no paper table on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 124,
    "roll": "5057280",
    "reg": "23223051328",
    "name": "MD. JAHIDUL ISLAM",
@@ -6524,9 +6649,10 @@
     }
    ],
    "notes": "Absent: 8211571,8212351,8212353,8212355,8212357,8212359,8212361,8216651,8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 125,
    "roll": "5057281",
    "reg": "23223051335",
    "name": "MD.SHAWON HOWLADER",
@@ -6581,9 +6707,10 @@
     }
    ],
    "notes": "Absent: 8216652",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 126,
    "roll": "5057282",
    "reg": "23223051362",
    "name": "MD. MASHRAFI KHAN",
@@ -6639,9 +6766,10 @@
     }
    ],
    "notes": "",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 127,
    "roll": "5057283",
    "reg": "18223052268",
    "name": "MST.SABINA AKTER",
@@ -6657,9 +6785,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 128,
    "roll": "5057284",
    "reg": "18223052286",
    "name": "MD. SHAHIN GOMOSTA",
@@ -6682,9 +6811,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 129,
    "roll": "5057285",
    "reg": "19223060524",
    "name": "VIBEK MANDAL",
@@ -6702,35 +6832,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
-   "roll": "5057286",
-   "reg": "19223060527",
-   "name": "REDOY HOWLADER",
-   "session": "2019-20/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
-   "roll": "5057287",
-   "reg": "19223060536",
-   "name": "LAMIA AKTER",
-   "session": "2019-20/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
+   "sl": 130,
    "roll": "5057288",
    "reg": "20223060603",
    "name": "MD. SAKIB HASAN",
@@ -6746,9 +6851,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 131,
    "roll": "5057289",
    "reg": "20223060663",
    "name": "MD. BELLAL MOLLIK",
@@ -6763,10 +6869,11 @@
      "grade": "Absent"
     }
    ],
-   "notes": "IMP - improvement papers only; status not shown on sheet | Absent: 212305",
-   "error": null
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   },
   {
+   "sl": 132,
    "roll": "5057290",
    "reg": "20223060679",
    "name": "KANIJ FATIMA. SARNA.",
@@ -6782,9 +6889,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 133,
    "roll": "5057291",
    "reg": "21223052029",
    "name": "FOYSAL EVAN",
@@ -6804,9 +6912,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 134,
    "roll": "5057292",
    "reg": "21223052032",
    "name": "MD. RAHA MATULLA",
@@ -6821,10 +6930,11 @@
      "grade": "Absent"
     }
    ],
-   "notes": "IMP - improvement papers only; status not shown on sheet | Absent: 212305",
-   "error": null
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   },
   {
+   "sl": 135,
    "roll": "5057293",
    "reg": "21223052049",
    "name": "MAKSUDA",
@@ -6843,10 +6953,11 @@
      "grade": "Absent"
     }
    ],
-   "notes": "IMP - improvement papers only; status not shown on sheet | Absent: 212303,212305",
-   "error": null
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   },
   {
+   "sl": 136,
    "roll": "5057294",
    "reg": "21223052058",
    "name": "MD. MOHASIN",
@@ -6864,9 +6975,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 137,
    "roll": "5057295",
    "reg": "21223052079",
    "name": "MIDUL CHANDRA PAL",
@@ -6882,9 +6994,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 138,
    "roll": "5057296",
    "reg": "21223052156",
    "name": "MD. MINUL ISLAM LEON",
@@ -6900,9 +7013,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 139,
    "roll": "5057297",
    "reg": "22223052338",
    "name": "MD. RAKIB SHARIF",
@@ -6918,9 +7032,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 140,
    "roll": "5057298",
    "reg": "22223052350",
    "name": "MD SIFAT ISLAM TANJIT",
@@ -6936,9 +7051,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 141,
    "roll": "5057299",
    "reg": "22223052352",
    "name": "JUBAIR RABBI",
@@ -6954,9 +7070,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 142,
    "roll": "5057300",
    "reg": "22223052353",
    "name": "SAYEM SIKDER",
@@ -6972,22 +7089,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
-   "roll": "5057301",
-   "reg": "22223052360",
-   "name": "PRIYANKA BISWAS APARNA",
-   "session": "2022-23/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
+   "sl": 143,
    "roll": "5057302",
    "reg": "22223052362",
    "name": "BANYA HALDER",
@@ -7005,9 +7110,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 144,
    "roll": "5057303",
    "reg": "22223052370",
    "name": "SHIBU DATTA",
@@ -7023,9 +7129,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 145,
    "roll": "5057304",
    "reg": "22223052371",
    "name": "TANJIM JAMAN FIDAN",
@@ -7045,9 +7152,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 146,
    "roll": "5057305",
    "reg": "22223052372",
    "name": "SORUK AFROSE",
@@ -7063,9 +7171,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 147,
    "roll": "5057306",
    "reg": "22223052384",
    "name": "PARVEJ HOWLADER",
@@ -7081,9 +7190,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 148,
    "roll": "5057307",
    "reg": "22223052399",
    "name": "AMENA",
@@ -7099,9 +7209,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 149,
    "roll": "5057308",
    "reg": "22223052408",
    "name": "MD.AHAD HOSSION",
@@ -7124,9 +7235,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 150,
    "roll": "5057309",
    "reg": "22223052436",
    "name": "SYED ASHIQUR RAHMAN",
@@ -7142,9 +7254,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 151,
    "roll": "5057310",
    "reg": "22223052442",
    "name": "MD. ASHRAFUL ALOM",
@@ -7160,9 +7273,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 152,
    "roll": "5057311",
    "reg": "22223052448",
    "name": "RAKIB CHOWDHURY",
@@ -7182,9 +7296,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 153,
    "roll": "5057312",
    "reg": "22223052450",
    "name": "MST: SUMAIA",
@@ -7199,10 +7314,11 @@
      "grade": "Absent"
     }
    ],
-   "notes": "IMP - improvement papers only; status not shown on sheet | Absent: 212303",
-   "error": null
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   },
   {
+   "sl": 154,
    "roll": "5057313",
    "reg": "22223052456",
    "name": "MD. SAHADAD HOSSEN SAGOR",
@@ -7224,22 +7340,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
-   "roll": "5057314",
-   "reg": "23223051209",
-   "name": "ONNONTA ISLAM TRISHA",
-   "session": "2023-24/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
+   "sl": 155,
    "roll": "5057315",
    "reg": "23223051211",
    "name": "AL-MAHATIB MOHAMMED",
@@ -7265,9 +7369,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 156,
    "roll": "5057316",
    "reg": "23223051214",
    "name": "MD. HAMIM KHAN",
@@ -7293,9 +7398,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 157,
    "roll": "5057317",
    "reg": "23223051215",
    "name": "SUMAIYA AKTER",
@@ -7326,10 +7432,11 @@
      "grade": "B-"
     }
    ],
-   "notes": "IMP - improvement papers only; status not shown on sheet | Absent: 212305",
-   "error": null
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   },
   {
+   "sl": 158,
    "roll": "5057318",
    "reg": "23223051222",
    "name": "MD. SADIKUR RAHMAN SHAD",
@@ -7353,9 +7460,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 159,
    "roll": "5057319",
    "reg": "23223051223",
    "name": "MD. SALMAN AHMED",
@@ -7375,9 +7483,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 160,
    "roll": "5057320",
    "reg": "23223051224",
    "name": "MST. MUNIA AKTER MIM",
@@ -7393,9 +7502,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 161,
    "roll": "5057321",
    "reg": "23223051225",
    "name": "CHADNI RANI",
@@ -7419,9 +7529,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 162,
    "roll": "5057322",
    "reg": "23223051240",
    "name": "NAZNIN AKTER",
@@ -7441,9 +7552,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 163,
    "roll": "5057323",
    "reg": "23223051253",
    "name": "FATEMA AKTER",
@@ -7459,9 +7571,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 164,
    "roll": "5057324",
    "reg": "23223051256",
    "name": "MUNIA AKTER RIYA",
@@ -7477,9 +7590,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 165,
    "roll": "5057325",
    "reg": "23223051259",
    "name": "KAZI RUBAYEAT ISLAM ORPA",
@@ -7495,9 +7609,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 166,
    "roll": "5057326",
    "reg": "23223051261",
    "name": "JANNATUL FERDOUS",
@@ -7520,10 +7635,11 @@
      "grade": "Absent"
     }
    ],
-   "notes": "IMP - improvement papers only; status not shown on sheet | Absent: 212305,212307,212309",
-   "error": null
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   },
   {
+   "sl": 167,
    "roll": "5057327",
    "reg": "23223051268",
    "name": "MUNNA",
@@ -7547,9 +7663,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 168,
    "roll": "5057328",
    "reg": "23223051282",
    "name": "MD. MOEN HOWLADER",
@@ -7567,9 +7684,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 169,
    "roll": "5057329",
    "reg": "23223051289",
    "name": "ANAMIKA RANI",
@@ -7589,22 +7707,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
-   "roll": "5057330",
-   "reg": "23223051290",
-   "name": "FATEMA AKTER",
-   "session": "2023-24/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
+   "sl": 170,
    "roll": "5057331",
    "reg": "23223051293",
    "name": "UMME SALMA",
@@ -7620,9 +7726,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 171,
    "roll": "5057332",
    "reg": "23223051296",
    "name": "ISRAT JAHAN EVA",
@@ -7642,9 +7749,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 172,
    "roll": "5057333",
    "reg": "23223051300",
    "name": "ZUMUR DEURI",
@@ -7668,9 +7776,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 173,
    "roll": "5057334",
    "reg": "23223051301",
    "name": "MOHONA LABONNO PREONTI",
@@ -7696,9 +7805,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 174,
    "roll": "5057335",
    "reg": "23223051307",
    "name": "MST. JUTHI AKTER",
@@ -7714,9 +7824,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 175,
    "roll": "5057336",
    "reg": "23223051309",
    "name": "MD. NAHIDUL ISLAM",
@@ -7736,9 +7847,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 176,
    "roll": "5057337",
    "reg": "23223051316",
    "name": "KHANDAKER TAMIM",
@@ -7757,10 +7869,11 @@
      "grade": "Absent"
     }
    ],
-   "notes": "IMP - improvement papers only; status not shown on sheet | Absent: 212301,212305",
-   "error": null
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   },
   {
+   "sl": 177,
    "roll": "5057338",
    "reg": "23223051319",
    "name": "MD. IMON BAHADUR",
@@ -7780,9 +7893,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 178,
    "roll": "5057339",
    "reg": "23223051320",
    "name": "MST. FARJANA AKTER",
@@ -7802,35 +7916,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
-   "roll": "5057340",
-   "reg": "23223051326",
-   "name": "MD. SHAFIUR RAHMAN",
-   "session": "2023-24/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
-   "roll": "5057341",
-   "reg": "23223051334",
-   "name": "PERVEJ HOWLADER",
-   "session": "2023-24/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
+   "sl": 179,
    "roll": "5057342",
    "reg": "23223051336",
    "name": "MD.KAIUM KHAN",
@@ -7846,9 +7935,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
+   "sl": 180,
    "roll": "5057343",
    "reg": "23223051339",
    "name": "MD. SAKIB HOSEN",
@@ -7872,22 +7962,10 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
   },
   {
-   "roll": "5057344",
-   "reg": "23223051344",
-   "name": "MUKTA RANI",
-   "session": "2023-24/IMP",
-   "result": "ERROR",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "portal: Registration not found",
-   "error": null
-  },
-  {
+   "sl": 181,
    "roll": "5057345",
    "reg": "23223051348",
    "name": "UMMAY HABIBA",
@@ -7903,7 +7981,174 @@
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": null
+   "error": ""
+  },
+  {
+   "sl": 182,
+   "roll": "5057286",
+   "reg": "19223060527",
+   "name": "REDOY HOWLADER",
+   "session": "2019-20/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212303",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 183,
+   "roll": "5057287",
+   "reg": "19223060536",
+   "name": "LAMIA AKTER",
+   "session": "2019-20/IMP",
+   "result": "Not shown",
+   "gpa": 2.38,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211501",
+     "grade": "C"
+    },
+    {
+     "code": "212303",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 184,
+   "roll": "5057301",
+   "reg": "22223052360",
+   "name": "PRIYANKA BISWAS APARNA",
+   "session": "2022-23/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212303",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 185,
+   "roll": "5057314",
+   "reg": "23223051209",
+   "name": "ONNONTA ISLAM TRISHA",
+   "session": "2023-24/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 186,
+   "roll": "5057330",
+   "reg": "23223051290",
+   "name": "FATEMA AKTER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.38,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211501",
+     "grade": "C+"
+    },
+    {
+     "code": "212305",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 187,
+   "roll": "5057340",
+   "reg": "23223051326",
+   "name": "MD. SHAFIUR RAHMAN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211501",
+     "grade": "C"
+    },
+    {
+     "code": "212301",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 188,
+   "roll": "5057341",
+   "reg": "23223051334",
+   "name": "PERVEJ HOWLADER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212303",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 189,
+   "roll": "5057344",
+   "reg": "23223051344",
+   "name": "MUKTA RANI",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211501",
+     "grade": "C"
+    },
+    {
+     "code": "212301",
+     "grade": "B-"
+    },
+    {
+     "code": "212303",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
   }
  ]
 }
