@@ -177,7 +177,7 @@
    "name": "ASRAFUL ISLAM SIAM",
    "session": "2024-25/REG",
    "result": "Promoted",
-   "gpa": 3.16,
+   "gpa": 3.11,
    "partial": false,
    "failed": [],
    "grades": [
@@ -204,6 +204,10 @@
     {
      "code": "8212559",
      "grade": "B"
+    },
+    {
+     "code": "8212561",
+     "grade": "B-"
     },
     {
      "code": "8216651",
