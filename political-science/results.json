@@ -14050,7 +14050,7 @@
    "error": ""
   },
   {
-   "sl": 312,
+   "sl": 311,
    "roll": "5055752",
    "reg": "20219059392",
    "name": "LAMIA KHANAM",
@@ -14069,7 +14069,7 @@
    "error": ""
   },
   {
-   "sl": 313,
+   "sl": 312,
    "roll": "5055755",
    "reg": "20219059538",
    "name": "MD. IMAM HOSEN",
@@ -14092,7 +14092,7 @@
    "error": ""
   },
   {
-   "sl": 314,
+   "sl": 313,
    "roll": "5055760",
    "reg": "22219050979",
    "name": "MD. ABDULLAH AL BELAL",
@@ -14111,7 +14111,7 @@
    "error": ""
   },
   {
-   "sl": 315,
+   "sl": 314,
    "roll": "5055767",
    "reg": "23219049879",
    "name": "JANNATUL FERDOUS MIM",
@@ -14134,7 +14134,7 @@
    "error": ""
   },
   {
-   "sl": 316,
+   "sl": 315,
    "roll": "5055774",
    "reg": "23219049943",
    "name": "YEAMIN HOWLADER",
@@ -14153,7 +14153,7 @@
    "error": ""
   },
   {
-   "sl": 317,
+   "sl": 316,
    "roll": "5055787",
    "reg": "23219050011",
    "name": "LIZA",
@@ -14172,7 +14172,7 @@
    "error": ""
   },
   {
-   "sl": 318,
+   "sl": 317,
    "roll": "5055788",
    "reg": "23219050013",
    "name": "SONIA AKTER",
@@ -14191,7 +14191,7 @@
    "error": ""
   },
   {
-   "sl": 319,
+   "sl": 318,
    "roll": "5055789",
    "reg": "23219050034",
    "name": "MIM AKTER LIZA",
@@ -14214,7 +14214,7 @@
    "error": ""
   },
   {
-   "sl": 320,
+   "sl": 319,
    "roll": "5055790",
    "reg": "23219050045",
    "name": "MST. LABIBA AKTER",
@@ -14237,21 +14237,7 @@
    "error": ""
   },
   {
-   "sl": 321,
-   "roll": "5055794",
-   "reg": "23219050113",
-   "name": "SABIRA AKTER",
-   "session": "2023-24/IMP",
-   "result": "Registration not found",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": ""
-  },
-  {
-   "sl": 322,
+   "sl": 320,
    "roll": "5055795",
    "reg": "23219050115",
    "name": "MIRAJUL ISLAM",
@@ -14270,7 +14256,7 @@
    "error": ""
   },
   {
-   "sl": 323,
+   "sl": 321,
    "roll": "5055796",
    "reg": "23219050120",
    "name": "MORIOM AKTER",
@@ -14301,7 +14287,7 @@
    "error": ""
   },
   {
-   "sl": 324,
+   "sl": 322,
    "roll": "5055797",
    "reg": "23219050128",
    "name": "SARABAN TOHURA",
@@ -14324,7 +14310,7 @@
    "error": ""
   },
   {
-   "sl": 325,
+   "sl": 323,
    "roll": "5055798",
    "reg": "23219050133",
    "name": "MD. ARAFAT RAHMAN SIAM",
@@ -14351,7 +14337,7 @@
    "error": ""
   },
   {
-   "sl": 326,
+   "sl": 324,
    "roll": "5055799",
    "reg": "23219050136",
    "name": "MEHERIN ISLAM",
@@ -14374,7 +14360,7 @@
    "error": ""
   },
   {
-   "sl": 327,
+   "sl": 325,
    "roll": "5055800",
    "reg": "23219050137",
    "name": "TASMIA SHARIF MIM",
@@ -14393,7 +14379,7 @@
    "error": ""
   },
   {
-   "sl": 328,
+   "sl": 326,
    "roll": "5055801",
    "reg": "23219050138",
    "name": "MD. BELLAL HOWLADER",
@@ -14416,7 +14402,7 @@
    "error": ""
   },
   {
-   "sl": 329,
+   "sl": 327,
    "roll": "5055802",
    "reg": "23219050139",
    "name": "MD. TANJIMUL HASAN ESHA",
@@ -14435,7 +14421,7 @@
    "error": ""
   },
   {
-   "sl": 330,
+   "sl": 328,
    "roll": "5055803",
    "reg": "23219050163",
    "name": "JAFRIN MEHERIN MIM",
@@ -14458,7 +14444,7 @@
    "error": ""
   },
   {
-   "sl": 331,
+   "sl": 329,
    "roll": "5055804",
    "reg": "23219050164",
    "name": "SNIGDHA ROY SHASHI",
@@ -14489,7 +14475,7 @@
    "error": ""
   },
   {
-   "sl": 332,
+   "sl": 330,
    "roll": "5055805",
    "reg": "23219050175",
    "name": "SAYEDA AKTER MIM",
@@ -14518,7 +14504,7 @@
    "error": ""
   },
   {
-   "sl": 333,
+   "sl": 331,
    "roll": "5055806",
    "reg": "23219050179",
    "name": "SADIKUR RAHAMAN SABBIR",
@@ -14537,7 +14523,7 @@
    "error": ""
   },
   {
-   "sl": 334,
+   "sl": 332,
    "roll": "5055807",
    "reg": "23219050181",
    "name": "MD. SHAHREAR ROKON",
@@ -14564,7 +14550,7 @@
    "error": ""
   },
   {
-   "sl": 335,
+   "sl": 333,
    "roll": "5055808",
    "reg": "23219050184",
    "name": "MD. MOSHIUR RAHMAN PRINCE",
@@ -14578,6 +14564,25 @@
      "code": "211905",
      "grade": "C"
     },
+    {
+     "code": "212009",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 335,
+   "roll": "5055794",
+   "reg": "23219050113",
+   "name": "SABIRA AKTER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
     {
      "code": "212009",
      "grade": "B"
