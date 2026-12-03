@@ -4,7 +4,7 @@
   "subject": "Management (26)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 577,
-  "loaded": 340,
+  "loaded": 360,
   "sample": false,
   "generated": "2026-12-03",
   "source": "result.nu.ac.bd"
@@ -18331,6 +18331,1047 @@
     {
      "code": "8216652",
      "grade": "A"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 341,
+   "roll": "5058498",
+   "reg": "24226045060",
+   "name": "SYED RAHAT",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 1.81,
+   "partial": false,
+   "failed": [
+    "8212657",
+    "8212659",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "D"
+    },
+    {
+     "code": "8212653",
+     "grade": "C+"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 342,
+   "roll": "5058499",
+   "reg": "24226045062",
+   "name": "MD. RAFIKUL ISLAM",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.17,
+   "partial": false,
+   "failed": [
+    "8212659",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "B"
+    },
+    {
+     "code": "8212653",
+     "grade": "C+"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "D"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 343,
+   "roll": "5058500",
+   "reg": "24226045063",
+   "name": "MD. RIFAT KHAN",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 0.78,
+   "partial": false,
+   "failed": [
+    "8212651",
+    "8212653",
+    "8212657",
+    "8212659",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "D"
+    },
+    {
+     "code": "8212657",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "D"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8216652",
+   "error": ""
+  },
+  {
+   "sl": 344,
+   "roll": "5058501",
+   "reg": "24226045064",
+   "name": "MAHBUBA JAHAN ZINIA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.44,
+   "partial": false,
+   "failed": [
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "B+"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "B-"
+    },
+    {
+     "code": "8212659",
+     "grade": "D"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 345,
+   "roll": "5058502",
+   "reg": "24226045065",
+   "name": "RIDOY ALI",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.0,
+   "partial": false,
+   "failed": [
+    "8212653",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "C"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "C"
+    },
+    {
+     "code": "8212657",
+     "grade": "C"
+    },
+    {
+     "code": "8212659",
+     "grade": "C"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "C"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 346,
+   "roll": "5058503",
+   "reg": "24226045066",
+   "name": "MD. ZUBAEAR",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.03,
+   "partial": false,
+   "failed": [
+    "8212661",
+    "8216651"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "C+"
+    },
+    {
+     "code": "8212659",
+     "grade": "D"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 347,
+   "roll": "5058504",
+   "reg": "24226045068",
+   "name": "ABDUR RAHMAN",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 1.0,
+   "partial": false,
+   "failed": [
+    "8212651",
+    "8212653",
+    "8212657",
+    "8212659",
+    "8212661",
+    "8216651"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "C"
+    },
+    {
+     "code": "8212657",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 348,
+   "roll": "5058505",
+   "reg": "24226045069",
+   "name": "RAHUL VAKTO",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.03,
+   "partial": false,
+   "failed": [
+    "8212659",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C"
+    },
+    {
+     "code": "8212653",
+     "grade": "C"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "C"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "C"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 349,
+   "roll": "5058506",
+   "reg": "24226045070",
+   "name": "ABDULLAH TASDID MAHI",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 0.92,
+   "partial": false,
+   "failed": [
+    "8212651",
+    "8212653",
+    "8212655",
+    "8212657",
+    "8212659",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212657",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "D"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 350,
+   "roll": "5058507",
+   "reg": "24226045071",
+   "name": "DISHA HALDER",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.67,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B"
+    },
+    {
+     "code": "8212651",
+     "grade": "B"
+    },
+    {
+     "code": "8212653",
+     "grade": "C"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "C"
+    },
+    {
+     "code": "8212659",
+     "grade": "C+"
+    },
+    {
+     "code": "8212661",
+     "grade": "D"
+    },
+    {
+     "code": "8216651",
+     "grade": "C"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 351,
+   "roll": "5058508",
+   "reg": "24226045072",
+   "name": "DIP DAS",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 1.56,
+   "partial": false,
+   "failed": [
+    "8212653",
+    "8212659",
+    "8212661",
+    "8216651"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "B-"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 352,
+   "roll": "5058509",
+   "reg": "24226045073",
+   "name": "SHAMIMA ISLAM MALIHA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.86,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "B+"
+    },
+    {
+     "code": "8212653",
+     "grade": "C+"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "B"
+    },
+    {
+     "code": "8212659",
+     "grade": "B-"
+    },
+    {
+     "code": "8212661",
+     "grade": "C"
+    },
+    {
+     "code": "8216651",
+     "grade": "C+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 353,
+   "roll": "5058510",
+   "reg": "24226045074",
+   "name": "UMME KULSUM RINGKY",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.53,
+   "partial": false,
+   "failed": [
+    "8212659"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B"
+    },
+    {
+     "code": "8212651",
+     "grade": "B-"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "C+"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "B-"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 354,
+   "roll": "5058511",
+   "reg": "24226045076",
+   "name": "POPY AKTER",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.86,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "C+"
+    },
+    {
+     "code": "8212659",
+     "grade": "B+"
+    },
+    {
+     "code": "8212661",
+     "grade": "B+"
+    },
+    {
+     "code": "8216651",
+     "grade": "C+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 355,
+   "roll": "5058512",
+   "reg": "24226045077",
+   "name": "SINTHIA RAHMAN ONNONA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.08,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "C+"
+    },
+    {
+     "code": "8212655",
+     "grade": "B"
+    },
+    {
+     "code": "8212657",
+     "grade": "C"
+    },
+    {
+     "code": "8212659",
+     "grade": "A"
+    },
+    {
+     "code": "8212661",
+     "grade": "A-"
+    },
+    {
+     "code": "8216651",
+     "grade": "A"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 356,
+   "roll": "5058513",
+   "reg": "24226045079",
+   "name": "MD. SHAMIUL ALIM",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.47,
+   "partial": false,
+   "failed": [
+    "8212657"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "B-"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212659",
+     "grade": "B-"
+    },
+    {
+     "code": "8212661",
+     "grade": "B+"
+    },
+    {
+     "code": "8216651",
+     "grade": "C+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 357,
+   "roll": "5058514",
+   "reg": "24226045080",
+   "name": "JIT MOLLIK",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.5,
+   "partial": false,
+   "failed": [
+    "8212659"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "C+"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "B+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 358,
+   "roll": "5058515",
+   "reg": "21226053073",
+   "name": "NADIM MOLLA",
+   "session": "2021-22/IRR",
+   "result": "Reported",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "status Reported; no paper table on sheet",
+   "error": ""
+  },
+  {
+   "sl": 359,
+   "roll": "5058516",
+   "reg": "22226053054",
+   "name": "SHAKILA AKTER",
+   "session": "2022-23/IRR",
+   "result": "Promoted",
+   "gpa": 2.06,
+   "partial": false,
+   "failed": [
+    "8212653",
+    "8212659"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "C"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "C+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 360,
+   "roll": "5058517",
+   "reg": "22226053112",
+   "name": "SAYEM SARDER",
+   "session": "2022-23/IRR",
+   "result": "Promoted",
+   "gpa": 1.19,
+   "partial": false,
+   "failed": [
+    "8212651",
+    "8212653",
+    "8212655",
+    "8212657",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212657",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212659",
+     "grade": "C+"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "D"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
     }
    ],
    "notes": "",
