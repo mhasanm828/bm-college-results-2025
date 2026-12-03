@@ -11953,20 +11953,6 @@
   },
   {
    "sl": 252,
-   "roll": "5059932",
-   "reg": "22233054365",
-   "name": "MD. JUWEL KHAN",
-   "session": "2022-23/IMP",
-   "result": "Registration not found",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": ""
-  },
-  {
-   "sl": 253,
    "roll": "5059933",
    "reg": "22233054366",
    "name": "MST. TANJUN ALAM EMA",
@@ -11987,7 +11973,7 @@
    "error": ""
   },
   {
-   "sl": 254,
+   "sl": 253,
    "roll": "5059934",
    "reg": "23233053081",
    "name": "ARGHYA ROY",
@@ -12006,7 +11992,7 @@
    "error": ""
   },
   {
-   "sl": 255,
+   "sl": 254,
    "roll": "5059935",
    "reg": "23233053084",
    "name": "MD. AZIZUL HAQUE",
@@ -12031,7 +12017,7 @@
    "error": ""
   },
   {
-   "sl": 256,
+   "sl": 255,
    "roll": "5059936",
    "reg": "23233053085",
    "name": "LIKHAN CHANDRA DAS",
@@ -12061,7 +12047,7 @@
    "error": ""
   },
   {
-   "sl": 257,
+   "sl": 256,
    "roll": "5059937",
    "reg": "23233053088",
    "name": "MAHIA MAJUMDER",
@@ -12082,7 +12068,7 @@
    "error": ""
   },
   {
-   "sl": 258,
+   "sl": 257,
    "roll": "5059938",
    "reg": "23233053091",
    "name": "KARNIZ FATEMA MYSHA",
@@ -12101,7 +12087,7 @@
    "error": ""
   },
   {
-   "sl": 259,
+   "sl": 258,
    "roll": "5059939",
    "reg": "23233053098",
    "name": "MD. SAIFUL ISLAM",
@@ -12124,7 +12110,7 @@
    "error": ""
   },
   {
-   "sl": 260,
+   "sl": 259,
    "roll": "5059940",
    "reg": "23233053109",
    "name": "AYESHA SIDDEKA SATHI",
@@ -12143,7 +12129,7 @@
    "error": ""
   },
   {
-   "sl": 261,
+   "sl": 260,
    "roll": "5059941",
    "reg": "23233053116",
    "name": "SRABONI RANI",
@@ -12162,7 +12148,7 @@
    "error": ""
   },
   {
-   "sl": 262,
+   "sl": 261,
    "roll": "5059942",
    "reg": "23233053154",
    "name": "MD. ROKNUJJAMAN",
@@ -12185,7 +12171,7 @@
    "error": ""
   },
   {
-   "sl": 263,
+   "sl": 262,
    "roll": "5059943",
    "reg": "23233053156",
    "name": "MST SHOHELI AKTER TINNI",
@@ -12204,7 +12190,7 @@
    "error": ""
   },
   {
-   "sl": 264,
+   "sl": 263,
    "roll": "5059944",
    "reg": "23233053162",
    "name": "MD. SHAMIM HOSSAN",
@@ -12229,7 +12215,7 @@
    "error": ""
   },
   {
-   "sl": 265,
+   "sl": 264,
    "roll": "5059945",
    "reg": "23233053164",
    "name": "JANNATUL FERDAUSH",
@@ -12252,7 +12238,7 @@
    "error": ""
   },
   {
-   "sl": 266,
+   "sl": 265,
    "roll": "5059946",
    "reg": "23233053165",
    "name": "MD.NAHID",
@@ -12277,7 +12263,7 @@
    "error": ""
   },
   {
-   "sl": 267,
+   "sl": 266,
    "roll": "5059947",
    "reg": "23233053173",
    "name": "MD. RAKIB",
@@ -12307,7 +12293,7 @@
    "error": ""
   },
   {
-   "sl": 268,
+   "sl": 267,
    "roll": "5059948",
    "reg": "23233053175",
    "name": "SUMI AKTER RIAMONI",
@@ -12330,6 +12316,27 @@
     },
     {
      "code": "213301",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 268,
+   "roll": "5059932",
+   "reg": "22233054365",
+   "name": "MD. JUWEL KHAN",
+   "session": "2022-23/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212807"
+   ],
+   "grades": [
+    {
+     "code": "212807",
      "grade": "Fail"
     }
    ],
