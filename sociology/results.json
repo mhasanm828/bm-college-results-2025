@@ -4,7 +4,7 @@
   "subject": "Sociology (20)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 357,
-  "loaded": 260,
+  "loaded": 264,
   "sample": false,
   "generated": "2026-12-03",
   "source": "result.nu.ac.bd"
@@ -12357,6 +12357,208 @@
     {
      "code": "8216651",
      "grade": "C+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 261,
+   "roll": "5056109",
+   "reg": "24220043192",
+   "name": "MST. MARIAM AKTER",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 0.93,
+   "partial": false,
+   "failed": [
+    "8211959",
+    "8212051",
+    "8212055",
+    "8212057"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "D"
+    },
+    {
+     "code": "8211959",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212051",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212053",
+     "grade": "C+"
+    },
+    {
+     "code": "8212055",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212057",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "D"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8216652",
+   "error": ""
+  },
+  {
+   "sl": 262,
+   "roll": "5056110",
+   "reg": "24220043193",
+   "name": "MD. ARIF HOWLADER",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.22,
+   "partial": false,
+   "failed": [
+    "8212057"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8211959",
+     "grade": "B"
+    },
+    {
+     "code": "8212051",
+     "grade": "D"
+    },
+    {
+     "code": "8212053",
+     "grade": "C"
+    },
+    {
+     "code": "8212055",
+     "grade": "D"
+    },
+    {
+     "code": "8212057",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "C"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 263,
+   "roll": "5056111",
+   "reg": "24220043194",
+   "name": "ISRAT JAHAN SINTHIA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.31,
+   "partial": false,
+   "failed": [
+    "8212057"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8211959",
+     "grade": "C+"
+    },
+    {
+     "code": "8212051",
+     "grade": "C"
+    },
+    {
+     "code": "8212053",
+     "grade": "C+"
+    },
+    {
+     "code": "8212055",
+     "grade": "D"
+    },
+    {
+     "code": "8212057",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 264,
+   "roll": "5056112",
+   "reg": "24220043196",
+   "name": "MD. NESAR HOSSAN REHAD",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 1.34,
+   "partial": false,
+   "failed": [
+    "8211571",
+    "8212051",
+    "8212055",
+    "8212057"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "Fail"
+    },
+    {
+     "code": "8211959",
+     "grade": "C+"
+    },
+    {
+     "code": "8212051",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212053",
+     "grade": "C"
+    },
+    {
+     "code": "8212055",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212057",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "D"
     },
     {
      "code": "8216652",
