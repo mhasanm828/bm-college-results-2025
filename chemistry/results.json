@@ -4,7 +4,7 @@
   "subject": "Chemistry (28)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 234,
-  "loaded": 200,
+  "loaded": 220,
   "sample": false,
   "generated": "2026-12-03",
   "source": "result.nu.ac.bd"
@@ -9834,6 +9834,529 @@
     {
      "code": "213709",
      "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 201,
+   "roll": "5059134",
+   "reg": "23228052605",
+   "name": "SUBORNA RANI PUJA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 1.56,
+   "partial": true,
+   "failed": [
+    "212801"
+   ],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "C"
+    },
+    {
+     "code": "212801",
+     "grade": "Fail"
+    },
+    {
+     "code": "212803",
+     "grade": "D"
+    },
+    {
+     "code": "213709",
+     "grade": "D"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 202,
+   "roll": "5059135",
+   "reg": "23228052610",
+   "name": "MD. SHAHIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212801",
+     "grade": "D"
+    },
+    {
+     "code": "212805",
+     "grade": "D"
+    },
+    {
+     "code": "213709",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 203,
+   "roll": "5059136",
+   "reg": "23228052612",
+   "name": "MOUMITA AZAD",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 0.75,
+   "partial": true,
+   "failed": [
+    "213709",
+    "213711"
+   ],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "C"
+    },
+    {
+     "code": "213709",
+     "grade": "Fail"
+    },
+    {
+     "code": "213711",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 204,
+   "roll": "5059137",
+   "reg": "23228052613",
+   "name": "TANAY DAS PANNA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "C+"
+    },
+    {
+     "code": "212803",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 205,
+   "roll": "5059138",
+   "reg": "23228052618",
+   "name": "NUSRAT JAHAN NADIA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "C+"
+    },
+    {
+     "code": "212805",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 206,
+   "roll": "5059139",
+   "reg": "23228052619",
+   "name": "TASMIMA SHAHARIAR TANZIM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "A-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 207,
+   "roll": "5059140",
+   "reg": "23228052620",
+   "name": "MD. PARVEZ",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 1.25,
+   "partial": true,
+   "failed": [
+    "212707"
+   ],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "Fail"
+    },
+    {
+     "code": "212803",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 208,
+   "roll": "5059141",
+   "reg": "23228052623",
+   "name": "TASIN RAHAMAN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "B-"
+    },
+    {
+     "code": "212803",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 209,
+   "roll": "5059142",
+   "reg": "23228052625",
+   "name": "MD. TARIKUL ISLAM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.12,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "A-"
+    },
+    {
+     "code": "212709",
+     "grade": "A-"
+    },
+    {
+     "code": "212801",
+     "grade": "B"
+    },
+    {
+     "code": "212803",
+     "grade": "B+"
+    },
+    {
+     "code": "212805",
+     "grade": "B+"
+    },
+    {
+     "code": "213709",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 210,
+   "roll": "5059143",
+   "reg": "23228052629",
+   "name": "NUSRAT JAHAN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "A-"
+    },
+    {
+     "code": "213709",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 211,
+   "roll": "5059144",
+   "reg": "23228052630",
+   "name": "MONTAZAR TOHFA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "B"
+    },
+    {
+     "code": "213709",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 212,
+   "roll": "5059145",
+   "reg": "23228052635",
+   "name": "MD. SEFAT HOSEN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.12,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "Absent"
+    },
+    {
+     "code": "212801",
+     "grade": "C"
+    },
+    {
+     "code": "213709",
+     "grade": "D"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 213,
+   "roll": "5059146",
+   "reg": "23228052636",
+   "name": "LISA KHANOM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 1.0,
+   "partial": true,
+   "failed": [
+    "213711"
+   ],
+   "grades": [
+    {
+     "code": "212801",
+     "grade": "D"
+    },
+    {
+     "code": "213711",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 214,
+   "roll": "5059147",
+   "reg": "23228052637",
+   "name": "SUMAYA AKTER",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212805",
+     "grade": "A-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 215,
+   "roll": "5059148",
+   "reg": "23228052638",
+   "name": "MD. AL- AMIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "Absent"
+    },
+    {
+     "code": "212801",
+     "grade": "C"
+    },
+    {
+     "code": "212803",
+     "grade": "B+"
+    },
+    {
+     "code": "213709",
+     "grade": "B-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 216,
+   "roll": "5059149",
+   "reg": "23228052640",
+   "name": "SUMIYA KHANAM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "213709",
+     "grade": "A"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 217,
+   "roll": "5059150",
+   "reg": "23228052641",
+   "name": "NUSRAT JAHAN DOLA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.06,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "A-"
+    },
+    {
+     "code": "212801",
+     "grade": "B-"
+    },
+    {
+     "code": "212805",
+     "grade": "B+"
+    },
+    {
+     "code": "213709",
+     "grade": "B-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 218,
+   "roll": "5059151",
+   "reg": "23228052644",
+   "name": "JOYANTI RANI DAS",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.1,
+   "partial": true,
+   "failed": [
+    "212803"
+   ],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "B-"
+    },
+    {
+     "code": "212801",
+     "grade": "B"
+    },
+    {
+     "code": "212803",
+     "grade": "Fail"
+    },
+    {
+     "code": "212805",
+     "grade": "C"
+    },
+    {
+     "code": "213709",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 219,
+   "roll": "5059152",
+   "reg": "23228052648",
+   "name": "MD.TAHOSIN KHAN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "D"
+    },
+    {
+     "code": "212805",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 220,
+   "roll": "5059153",
+   "reg": "23228052649",
+   "name": "ASHRAFUZZAMAN SAKIL",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212707",
+     "grade": "A"
+    },
+    {
+     "code": "212801",
+     "grade": "B+"
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
