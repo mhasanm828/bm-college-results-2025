@@ -1,0 +1,657 @@
+{
+ "meta": {
+  "exam": "Honours Part-1 Examination 2025",
+  "subject": "Finance & Banking (24)",
+  "college": "Govt. B.M. College, Barishal (1101)",
+  "total": 235,
+  "loaded": 40,
+  "sample": false,
+  "generated": "2026-12-03",
+  "source": "result.nu.ac.bd"
+ },
+ "students": [
+  {
+   "sl": 1,
+   "roll": "5057346",
+   "reg": "24224044046",
+   "name": "MUNIF BIN MOSTAFIZ",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 2,
+   "roll": "5057347",
+   "reg": "24224044047",
+   "name": "AKIF RAHMAN",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 3,
+   "roll": "5057348",
+   "reg": "24224044048",
+   "name": "MD. ZUBAER HOWLADER",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 4,
+   "roll": "5057349",
+   "reg": "24224044049",
+   "name": "JANNATUL FARDAUS",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 5,
+   "roll": "5057350",
+   "reg": "24224044050",
+   "name": "NAZIFA PARVEZ",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 6,
+   "roll": "5057351",
+   "reg": "24224044051",
+   "name": "ELMA JAHAN CHAYTI",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 7,
+   "roll": "5057352",
+   "reg": "24224044052",
+   "name": "ARPITA",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 8,
+   "roll": "5057353",
+   "reg": "24224044053",
+   "name": "KAREMA BINTA KABIR",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 9,
+   "roll": "5057354",
+   "reg": "24224044055",
+   "name": "JOY MONDOL",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 10,
+   "roll": "5057355",
+   "reg": "24224044056",
+   "name": "MD. KAHIRUL ISLAM",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 11,
+   "roll": "5057356",
+   "reg": "24224044057",
+   "name": "NAJIFA HAMID",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 12,
+   "roll": "5057357",
+   "reg": "24224044058",
+   "name": "MD. MIHAD HASSAN",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 13,
+   "roll": "5057358",
+   "reg": "24224044059",
+   "name": "SHIFAT",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 14,
+   "roll": "5057359",
+   "reg": "24224044060",
+   "name": "MD. SAKIB AKON",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 15,
+   "roll": "5057360",
+   "reg": "24224044061",
+   "name": "SOHANUR RAHMAN",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 16,
+   "roll": "5057361",
+   "reg": "24224044062",
+   "name": "MD. MAHADI HASAN",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 1.59,
+   "partial": false,
+   "failed": [
+    "8212451",
+    "8212455",
+    "8212457",
+    "8212459"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212451",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212453",
+     "grade": "B-"
+    },
+    {
+     "code": "8212455",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212457",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212459",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212461",
+     "grade": "Absent"
+    },
+    {
+     "code": "8216651",
+     "grade": "A-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "Absent: 8212461",
+   "error": ""
+  },
+  {
+   "sl": 17,
+   "roll": "5057362",
+   "reg": "24224044063",
+   "name": "TAHIATUL JANNAT RITHIN",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 18,
+   "roll": "5057363",
+   "reg": "24224044064",
+   "name": "CHANDAN SARKER",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 19,
+   "roll": "5057364",
+   "reg": "24224044066",
+   "name": "MOHAMMED ABIR KHAN",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 20,
+   "roll": "5057365",
+   "reg": "24224044068",
+   "name": "EMRAN HOSSAIN SHUVO",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 21,
+   "roll": "5057366",
+   "reg": "24224044069",
+   "name": "MD. YOUNUS",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 22,
+   "roll": "5057367",
+   "reg": "24224044071",
+   "name": "TALHA SAGOR",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 23,
+   "roll": "5057368",
+   "reg": "24224044072",
+   "name": "MD. ASHIQUR RAHMAN ANIK",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 24,
+   "roll": "5057369",
+   "reg": "24224044073",
+   "name": "NITI HALDER",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 25,
+   "roll": "5057370",
+   "reg": "24224044074",
+   "name": "ANIKA ISLAM PRITHILA",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 26,
+   "roll": "5057371",
+   "reg": "24224044075",
+   "name": "AYAN HALDER",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 27,
+   "roll": "5057372",
+   "reg": "24224044077",
+   "name": "MD. RAFI",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 28,
+   "roll": "5057373",
+   "reg": "24224044078",
+   "name": "MD. ASRAFUL ISLAM HRIDOY",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 29,
+   "roll": "5057374",
+   "reg": "24224044079",
+   "name": "MUBASHSIR ABDULLAH",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 30,
+   "roll": "5057375",
+   "reg": "24224044080",
+   "name": "ASRIN JAHAN ONI",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 31,
+   "roll": "5057376",
+   "reg": "24224044081",
+   "name": "ANJAN PANDAY",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 32,
+   "roll": "5057377",
+   "reg": "24224044082",
+   "name": "SOTAN BARAL",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 33,
+   "roll": "5057378",
+   "reg": "24224044083",
+   "name": "NAIM AHMMED SHAMIM",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 0.0,
+   "partial": false,
+   "failed": [
+    "8211571",
+    "8212451",
+    "8216651"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212451",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212453",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212455",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212457",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212459",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212461",
+     "grade": "Absent"
+    },
+    {
+     "code": "8216651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8212453,8212455,8212457,8212459,8212461,8216652",
+   "error": ""
+  },
+  {
+   "sl": 34,
+   "roll": "5057379",
+   "reg": "24224044084",
+   "name": "MD. TOUSIF ISLAM IMON",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 35,
+   "roll": "5057380",
+   "reg": "24224044086",
+   "name": "NISAT TASNIM",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 36,
+   "roll": "5057381",
+   "reg": "24224044087",
+   "name": "ALI HOSSAIN SHUVO",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 37,
+   "roll": "5057382",
+   "reg": "24224044089",
+   "name": "MST. SUMIA",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 38,
+   "roll": "5057383",
+   "reg": "24224044090",
+   "name": "MIM AKTER",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 39,
+   "roll": "5057384",
+   "reg": "24224044091",
+   "name": "RITU AKTER",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 40,
+   "roll": "5057385",
+   "reg": "24224044092",
+   "name": "SHAHRIAR RIFAT",
+   "session": "2024-25/REG",
+   "result": "Withheld",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [],
+   "notes": "",
+   "error": ""
+  }
+ ]
+}
