@@ -4,7 +4,7 @@
   "subject": "Philosophy (17)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 268,
-  "loaded": 260,
+  "loaded": 268,
   "sample": false,
   "generated": "2026-12-03",
   "source": "result.nu.ac.bd"
@@ -10777,6 +10777,172 @@
     {
      "code": "211703",
      "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 261,
+   "roll": "5055315",
+   "reg": "23217049676",
+   "name": "MOST. MARIOM AKTER MISTI",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211701",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 262,
+   "roll": "5055316",
+   "reg": "23217049682",
+   "name": "MD. LIMON FORAZI",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.62,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211703",
+     "grade": "B-"
+    },
+    {
+     "code": "212111",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 263,
+   "roll": "5055317",
+   "reg": "23217049686",
+   "name": "SURAIA YASMIN KOLY",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211701",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 264,
+   "roll": "5055318",
+   "reg": "23217049695",
+   "name": "LAVONI",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211701",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 265,
+   "roll": "5055319",
+   "reg": "23217049704",
+   "name": "SYEDA HAFSA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.88,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211701",
+     "grade": "B-"
+    },
+    {
+     "code": "211703",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 266,
+   "roll": "5055320",
+   "reg": "23217049705",
+   "name": "SAIKAT ISLAM HASIB",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211701",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 267,
+   "roll": "5055321",
+   "reg": "23217049707",
+   "name": "AJMAYN ISLAM RINTHY",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "211701"
+   ],
+   "grades": [
+    {
+     "code": "211701",
+     "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 268,
+   "roll": "5055322",
+   "reg": "23217049708",
+   "name": "ASADUL ISLAM KHAN (SHIAM)",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211501",
+     "grade": "C+"
+    },
+    {
+     "code": "211701",
+     "grade": "D"
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
