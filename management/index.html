@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ব্যবস্থাপনা ১ম বর্ষ পরীক্ষা ২০২৫ — ফলাফল | সরকারি ব্রজমোহন কলেজ, বরিশাল</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#16324f; --navy-dark:#0f2438; --gold:#c9a227; --gold-light:#f3e9c8;
+    --bg:#f4f6f8; --card:#ffffff; --text:#1c2733; --muted:#5c6b7a;
+    --green:#1e7d46; --green-bg:#e4f4e9; --red:#b3261e; --red-bg:#fdecea;
+    --amber:#8a6d00; --amber-bg:#fdf3cd; --border:#dbe2e8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Hind Siliguri',system-ui,-apple-system,'Segoe UI',sans-serif; background:var(--bg); color:var(--text); line-height:1.55;}
+  .wrap{max-width:960px; margin:0 auto; padding:0 14px 48px;}
+
+  /* Header */
+  header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-dark) 100%); color:#fff; border-bottom:4px solid var(--gold);}
+  header .wrap{padding-top:26px; padding-bottom:22px;}
+  header h1{font-size:1.5rem; font-weight:700; line-height:1.35;}
+  header .sub{color:#cdd8e4; font-size:.95rem; margin-top:6px;}
+  header .meta{margin-top:12px; display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{display:inline-block; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); color:#fff; border-radius:999px; padding:3px 12px; font-size:.82rem;}
+
+  /* Sample banner */
+  #sampleBanner{display:none; background:var(--amber-bg); border:1px solid var(--gold); color:var(--amber); border-radius:8px; padding:10px 14px; margin:16px 0 0; font-weight:600; font-size:.92rem;}
+
+  /* Summary cards */
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:18px 0 6px;}
+  .stat{background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 10px; text-align:center;}
+  .stat .num{font-size:1.45rem; font-weight:700; color:var(--navy);}
+  .stat .lbl{font-size:.82rem; color:var(--muted); margin-top:2px;}
+  .stat.green .num{color:var(--green);} .stat.red .num{color:var(--red);} .stat.gold .num{color:#8a6d00;}
+  .summary-line{margin:10px 2px 0; font-size:.92rem; color:var(--muted);}
+  .summary-line b{color:var(--navy);}
+
+  /* Search + filters */
+  .controls{margin-top:18px;}
+  #search{width:100%; padding:12px 14px; font-size:1rem; font-family:inherit; border:1px solid var(--border); border-radius:10px; background:#fff; outline:none;}
+  #search:focus{border-color:var(--gold); box-shadow:0 0 0 3px rgba(201,162,39,.25);}
+  .filters{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;}
+  .fbtn{font-family:inherit; font-size:.9rem; padding:7px 16px; border-radius:999px; border:1px solid var(--navy); background:#fff; color:var(--navy); cursor:pointer; font-weight:600;}
+  .fbtn.active{background:var(--navy); color:#fff;}
+  .fbtn .cnt{opacity:.75; font-size:.82rem; margin-left:2px;}
+  #resultCount{margin-top:12px; font-size:.9rem; color:var(--muted);}
+
+  /* Table */
+  .table-wrap{margin-top:10px; background:var(--card); border:1px solid var(--border); border-radius:10px; overflow-x:auto;}
+  table{width:100%; border-collapse:collapse; font-size:.95rem; min-width:560px;}
+  thead th{background:var(--navy); color:#fff; text-align:left; padding:10px 12px; font-weight:600; white-space:nowrap;}
+  thead th.num, td.num{text-align:center;}
+  tbody td{padding:10px 12px; border-top:1px solid var(--border);}
+  tbody tr{cursor:pointer;}
+  tbody tr:hover{background:#f8f6ec;}
+  td.rank{font-weight:700; color:var(--navy); text-align:center; white-space:nowrap;}
+  td.roll{font-weight:600; white-space:nowrap;}
+  td.gpa{font-weight:700; text-align:center; white-space:nowrap;}
+  .badge{display:inline-block; padding:2px 10px; border-radius:999px; font-size:.8rem; font-weight:600; white-space:nowrap;}
+  .badge.promoted{background:var(--green-bg); color:var(--green);}
+  .badge.failed{background:var(--red-bg); color:var(--red);}
+  .badge.other{background:#eef1f4; color:var(--muted);}
+  .badge.partial{background:var(--amber-bg); color:var(--amber); margin-left:6px;}
+  .fail-dot{color:var(--red); font-weight:700;}
+  #emptyMsg{display:none; text-align:center; padding:28px 12px; color:var(--muted);}
+  .note{margin-top:12px; font-size:.85rem; color:var(--muted);}
+  .note b{color:var(--navy);}
+
+  /* Detail modal */
+  .modal-bg{display:none; position:fixed; inset:0; background:rgba(10,25,40,.55); z-index:50; padding:16px; overflow-y:auto;}
+  .modal-bg.open{display:block;}
+  .modal{background:#fff; max-width:520px; margin:24px auto; border-radius:12px; overflow:hidden; border-top:5px solid var(--gold);}
+  .modal-head{background:var(--navy); color:#fff; padding:16px 18px; position:relative;}
+  .modal-head h2{font-size:1.2rem; line-height:1.4; padding-right:34px;}
+  .modal-head .roll-line{color:#cdd8e4; font-size:.9rem; margin-top:4px;}
+  .modal-close{position:absolute; top:10px; right:12px; background:none; border:none; color:#fff; font-size:1.5rem; cursor:pointer; line-height:1;}
+  .modal-body{padding:18px;}
+  .kv{display:grid; grid-template-columns:1fr 1fr; gap:8px 16px; margin-bottom:14px;}
+  .kv div{font-size:.93rem;}
+  .kv .k{color:var(--muted); font-size:.8rem;}
+  .kv .v{font-weight:600;}
+  .grades{width:100%; border-collapse:collapse; font-size:.93rem; min-width:0;}
+  .grades th{background:#eef1f4; color:var(--navy); text-align:left; padding:8px 10px;}
+  .grades td{padding:8px 10px; border-top:1px solid var(--border);}
+  .grades tr.fail td{background:var(--red-bg); color:var(--red); font-weight:600;}
+  .grades tr.absent td{background:var(--amber-bg); color:var(--amber); font-weight:600;}
+  .modal-foot{padding:0 18px 18px; font-size:.85rem; color:var(--muted);}
+
+  /* Footer */
+  footer{margin-top:26px; border-top:1px solid var(--border); padding-top:14px; font-size:.85rem; color:var(--muted);}
+  footer a{color:var(--navy); font-weight:600;}
+  .dl-btn{display:inline-block; margin-top:10px; background:var(--navy); color:#fff !important; text-decoration:none; padding:9px 18px; border-radius:8px; font-size:.92rem;}
+
+  @media (max-width:640px){
+    header h1{font-size:1.25rem;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .kv{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>ব্যবস্থাপনা ১ম বর্ষ পরীক্ষা ২০২৫ — ফলাফল</h1>
+    <p class="sub">সরকারি ব্রজমোহন কলেজ, বরিশাল (কলেজ কোড: 1101)<br>বিষয়: ব্যবস্থাপনা (26) &nbsp;|&nbsp; অনার্স পার্ট-১ পরীক্ষা ২০২৫</p>
+    <div class="meta">
+      <span class="chip">মোট পরীক্ষার্থী: <b id="metaTotal">—</b></span>
+      <span class="chip">Promoted: <b id="metaPromoted">—</b></span>
+      <span class="chip">Fail আছে: <b id="metaFail">—</b></span>
+      <span class="chip">Improvement: <b id="metaImp">—</b></span>
+    </div>
+  </div>
+</header>
+
+<div style="background:#fdf3cd;color:#5c4a00;border:1px solid #e8d27a;border-radius:10px;padding:10px 14px;margin:14px auto 0;max-width:960px;font-size:.95rem">আংশিক ফলাফল — এখন পর্যন্ত 20/577 জনের ফলাফল এসেছে; বাকি আসছে।</div>
+
+<div class="wrap">
+
+  <div id="sampleBanner">⚠️ নমুনা তথ্য: এই তালিকায় এখন শুধু একজন শিক্ষার্থীর ফলাফল আছে — পূর্ণ ১৮৯ জনের ফলাফল এখনো আসছে।</div>
+
+  <div class="stats">
+    <div class="stat"><div class="num" id="statTotal">—</div><div class="lbl">মোট পরীক্ষার্থী</div></div>
+    <div class="stat green"><div class="num" id="statPromoted">—</div><div class="lbl">Promoted</div></div>
+    <div class="stat red"><div class="num" id="statFail">—</div><div class="lbl">কোনো পেপারে Fail</div></div>
+    <div class="stat gold"><div class="num" id="statImp">—</div><div class="lbl">Improvement</div></div>
+  </div>
+  <p class="summary-line" id="summaryLine">তথ্য লোড হচ্ছে…</p>
+
+  <div class="controls">
+    <input type="search" id="search" placeholder="রোল নম্বর বা নাম দিয়ে খুঁজুন… (যেমন: 5057157 বা Prince)" autocomplete="off">
+    <div class="filters" id="filters">
+      <button class="fbtn active" data-filter="all">সবাই <span class="cnt" id="cntAll"></span></button>
+      <button class="fbtn" data-filter="promoted">Promoted <span class="cnt" id="cntPromoted"></span></button>
+      <button class="fbtn" data-filter="fail">Fail আছে <span class="cnt" id="cntFail"></span></button>
+      <button class="fbtn" data-filter="regular">Regular <span class="cnt" id="cntRegular"></span></button>
+      <button class="fbtn" data-filter="improvement">Improvement <span class="cnt" id="cntImp"></span></button>
+    </div>
+    <p id="resultCount"></p>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th class="num">মেধাক্রম</th><th>রোল</th><th>নাম</th><th class="num">GPA</th><th>ফলাফল</th></tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div id="emptyMsg">কোনো ফলাফল পাওয়া যায়নি। অন্য রোল বা নাম দিয়ে চেষ্টা করুন।</div>
+  </div>
+
+  <p class="note"><b>মেধাক্রম</b> শুধু পূর্ণ বর্ষের পরীক্ষার্থীদের (Regular / Irregular) GPA অনুযায়ী। <b>আংশিক</b> চিহ্নিত GPA শুধু ঐ পরীক্ষার্থী যে পেপারগুলোতে অংশ নিয়েছে তার উপর ভিত্তি করে — পূর্ণ বর্ষের GPA-এর সাথে তুলনীয় নয়, তাই তাদের মেধাক্রম দেওয়া হয়নি। কোনো সারিতে ক্লিক করলে পূর্ণ বিবরণ দেখা যাবে।</p>
+
+  <footer>
+    <p>তথ্যসূত্র: জাতীয় বিশ্ববিদ্যালয়ের ফলাফল পোর্টাল (result.nu.ac.bd) — Honours 1st Year, Exam 2025। GPA: NU গ্রেড পয়েন্ট অনুযায়ী (A+ 4.00, A 3.75, A- 3.50, B+ 3.25, B 3.00, B- 2.75, C+ 2.50, C 2.25, D 2.00, F 0.00), প্রতিটি পেপারে সমান ক্রেডিট ধরে।</p>
+    <a class="dl-btn" id="csvLink" href="../marketing-1st-year-2025-results.csv" download>⬇ পূর্ণ তালিকা CSV ডাউনলোড করুন</a>
+    <p style="margin-top:10px;">এই পেজে কোনো ছবি, NID, মোবাইল নম্বর বা জন্মতারিখ নেই — শুধু পরীক্ষার ফলাফল।</p>
+  </footer>
+</div>
+
+<!-- Detail modal -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <button class="modal-close" id="modalClose" aria-label="বন্ধ করুন">×</button>
+      <h2 id="mName"></h2>
+      <div class="roll-line" id="mRollLine"></div>
+    </div>
+    <div class="modal-body">
+      <div class="kv">
+        <div><div class="k">রেজিস্ট্রেশন নম্বর</div><div class="v" id="mReg"></div></div>
+        <div><div class="k">সেশন / ধরন</div><div class="v" id="mSession"></div></div>
+        <div><div class="k">ফলাফল</div><div class="v" id="mResult"></div></div>
+        <div><div class="k">GPA</div><div class="v" id="mGpa"></div></div>
+      </div>
+      <table class="grades">
+        <thead><tr><th>পেপার কোড</th><th>গ্রেড</th></tr></thead>
+        <tbody id="mGrades"></tbody>
+      </table>
+    </div>
+    <div class="modal-foot" id="mFoot"></div>
+  </div>
+</div>
+
+<script type="application/json" id="embedded-data">
+{
+ "meta": {
+  "exam": "Honours Part-1 Examination 2025",
+  "subject": "Management (26)",
+  "college": "Govt. B.M. College, Barishal (1101)",
+  "total": 577,
+  "loaded": 20,
+  "sample": false,
+  "generated": "2026-12-03",
+  "source": "result.nu.ac.bd"
+ },
+ "students": [
+  {
+   "sl": 1,
+   "roll": "5058158",
+   "reg": "24226044639",
+   "name": "MD. TUHIN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.03,
+   "partial": false,
+   "failed": [
+    "8212655",
+    "8212659",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B"
+    },
+    {
+     "code": "8212651",
+     "grade": "B-"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212657",
+     "grade": "B-"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 2,
+   "roll": "5058159",
+   "reg": "24226044640",
+   "name": "NIAMUL KABIR TASIN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.08,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "B"
+    },
+    {
+     "code": "8212653",
+     "grade": "B"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "A-"
+    },
+    {
+     "code": "8212659",
+     "grade": "C+"
+    },
+    {
+     "code": "8212661",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 3,
+   "roll": "5058160",
+   "reg": "24226044643",
+   "name": "FARHANA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.28,
+   "partial": false,
+   "failed": [
+    "8212655",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "B-"
+    },
+    {
+     "code": "8212653",
+     "grade": "B"
+    },
+    {
+     "code": "8212655",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212657",
+     "grade": "B+"
+    },
+    {
+     "code": "8212659",
+     "grade": "D"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 4,
+   "roll": "5058161",
+   "reg": "24226044645",
+   "name": "MAHFIJUL ISLAM ANIK",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.39,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "A-"
+    },
+    {
+     "code": "8212651",
+     "grade": "A-"
+    },
+    {
+     "code": "8212653",
+     "grade": "B"
+    },
+    {
+     "code": "8212655",
+     "grade": "B+"
+    },
+    {
+     "code": "8212657",
+     "grade": "A"
+    },
+    {
+     "code": "8212659",
+     "grade": "B"
+    },
+    {
+     "code": "8212661",
+     "grade": "B+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 5,
+   "roll": "5058162",
+   "reg": "24226044646",
+   "name": "ABIDA SULTANA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.19,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B"
+    },
+    {
+     "code": "8212651",
+     "grade": "A-"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "D"
+    },
+    {
+     "code": "8212657",
+     "grade": "A"
+    },
+    {
+     "code": "8212659",
+     "grade": "B-"
+    },
+    {
+     "code": "8212661",
+     "grade": "A-"
+    },
+    {
+     "code": "8216651",
+     "grade": "A-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 6,
+   "roll": "5058163",
+   "reg": "24226044647",
+   "name": "MD. JUNAYED HASAN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.11,
+   "partial": false,
+   "failed": [
+    "8212655",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212657",
+     "grade": "B+"
+    },
+    {
+     "code": "8212659",
+     "grade": "C"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 7,
+   "roll": "5058164",
+   "reg": "24226044648",
+   "name": "MD. RUBEL",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 2.06,
+   "partial": false,
+   "failed": [
+    "8212659"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C"
+    },
+    {
+     "code": "8212653",
+     "grade": "D"
+    },
+    {
+     "code": "8212655",
+     "grade": "C"
+    },
+    {
+     "code": "8212657",
+     "grade": "C+"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "C"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8216652",
+   "error": ""
+  },
+  {
+   "sl": 8,
+   "roll": "5058165",
+   "reg": "24226044649",
+   "name": "ANISA",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": null,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212651",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212653",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212655",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212657",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212659",
+     "grade": "Absent"
+    },
+    {
+     "code": "8212661",
+     "grade": "Absent"
+    },
+    {
+     "code": "8216651",
+     "grade": "Absent"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8211571,8212651,8212653,8212655,8212657,8212659,8212661,8216651,8216652",
+   "error": ""
+  },
+  {
+   "sl": 9,
+   "roll": "5058166",
+   "reg": "24226044650",
+   "name": "JOBAIR HOQUE TALHA",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 1.16,
+   "partial": false,
+   "failed": [
+    "8212651",
+    "8212653",
+    "8212655",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212657",
+     "grade": "C"
+    },
+    {
+     "code": "8212659",
+     "grade": "C+"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "C"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8216652",
+   "error": ""
+  },
+  {
+   "sl": 10,
+   "roll": "5058167",
+   "reg": "24226044651",
+   "name": "MST. JANNATI AKTER EVA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.94,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "B-"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "B"
+    },
+    {
+     "code": "8212657",
+     "grade": "B-"
+    },
+    {
+     "code": "8212659",
+     "grade": "B"
+    },
+    {
+     "code": "8212661",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 11,
+   "roll": "5058168",
+   "reg": "24226044652",
+   "name": "MST.MARZIA RAHMAN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.0,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "C+"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "B"
+    },
+    {
+     "code": "8212659",
+     "grade": "B+"
+    },
+    {
+     "code": "8212661",
+     "grade": "B-"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 12,
+   "roll": "5058169",
+   "reg": "24226044653",
+   "name": "MOST. AYASA SIDDIKA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.92,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "B"
+    },
+    {
+     "code": "8212659",
+     "grade": "B+"
+    },
+    {
+     "code": "8212661",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 13,
+   "roll": "5058170",
+   "reg": "24226044655",
+   "name": "BITHIKA PARUYA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.0,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "B"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "A-"
+    },
+    {
+     "code": "8212659",
+     "grade": "B-"
+    },
+    {
+     "code": "8212661",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 14,
+   "roll": "5058171",
+   "reg": "24226044656",
+   "name": "MORTUZA AHSAN MOON",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 1.53,
+   "partial": false,
+   "failed": [
+    "8212653",
+    "8212659",
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212651",
+     "grade": "C"
+    },
+    {
+     "code": "8212653",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "C"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8216652",
+   "error": ""
+  },
+  {
+   "sl": 15,
+   "roll": "5058172",
+   "reg": "24226044658",
+   "name": "SHAKILA HAQUE OISHE",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.67,
+   "partial": false,
+   "failed": [
+    "8212659"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B+"
+    },
+    {
+     "code": "8212651",
+     "grade": "B"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "A-"
+    },
+    {
+     "code": "8212659",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212661",
+     "grade": "D"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 16,
+   "roll": "5058173",
+   "reg": "24226044660",
+   "name": "TANZIM",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.72,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "C+"
+    },
+    {
+     "code": "8212655",
+     "grade": "C"
+    },
+    {
+     "code": "8212657",
+     "grade": "B+"
+    },
+    {
+     "code": "8212659",
+     "grade": "B+"
+    },
+    {
+     "code": "8212661",
+     "grade": "D"
+    },
+    {
+     "code": "8216651",
+     "grade": "C+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 17,
+   "roll": "5058174",
+   "reg": "24226044662",
+   "name": "TASRIF ISRA FARDIN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.92,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B"
+    },
+    {
+     "code": "8212651",
+     "grade": "B-"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "B"
+    },
+    {
+     "code": "8212659",
+     "grade": "A-"
+    },
+    {
+     "code": "8212661",
+     "grade": "D"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 18,
+   "roll": "5058175",
+   "reg": "24226044663",
+   "name": "ASRAFUZZAMAN ESAM",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.08,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "B"
+    },
+    {
+     "code": "8212653",
+     "grade": "B"
+    },
+    {
+     "code": "8212655",
+     "grade": "B"
+    },
+    {
+     "code": "8212657",
+     "grade": "B"
+    },
+    {
+     "code": "8212659",
+     "grade": "B-"
+    },
+    {
+     "code": "8212661",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 19,
+   "roll": "5058176",
+   "reg": "24226044664",
+   "name": "MD. SUM-NA KHAN TASRIF.",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.56,
+   "partial": false,
+   "failed": [
+    "8212661"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212651",
+     "grade": "C+"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "B-"
+    },
+    {
+     "code": "8212657",
+     "grade": "C+"
+    },
+    {
+     "code": "8212659",
+     "grade": "C+"
+    },
+    {
+     "code": "8212661",
+     "grade": "Fail"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 20,
+   "roll": "5058177",
+   "reg": "24226044665",
+   "name": "MD. INAM MOLLA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.81,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212651",
+     "grade": "C"
+    },
+    {
+     "code": "8212653",
+     "grade": "B-"
+    },
+    {
+     "code": "8212655",
+     "grade": "C+"
+    },
+    {
+     "code": "8212657",
+     "grade": "B-"
+    },
+    {
+     "code": "8212659",
+     "grade": "B+"
+    },
+    {
+     "code": "8212661",
+     "grade": "C"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  }
+ ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var students = [];
+  var meta = {};
+  var activeFilter = "all";
+  var query = "";
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  function fmtGpa(g){
+    if (g === null || g === undefined || g === "" || isNaN(Number(g))) return "—";
+    return Number(g).toFixed(2);
+  }
+  function isFailGrade(gr){
+    return String(gr).toLowerCase().indexOf("fail") === 0 || String(gr).toUpperCase() === "F";
+  }
+  function isAbsentGrade(gr){
+    return String(gr).toLowerCase() === "absent";
+  }
+  function resultBadge(s){
+    if (!s) return '<span class="badge other">তথ্য পাওয়া যায়নি</span>';
+    var st = String(s);
+    if (/promoted/i.test(st)) return '<span class="badge promoted">' + st + '</span>';
+    if (/not\s*promoted|fail/i.test(st)) return '<span class="badge failed">' + st + '</span>';
+    return '<span class="badge other">' + st + '</span>';
+  }
+  function esc(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+
+  function computeStats(){
+    var total = students.length;
+    var promoted = 0, failCount = 0, imp = 0, reg = 0, errors = 0;
+    var topGpa = null, topName = "";
+    students.forEach(function(s){
+      if (s.error) { errors++; return; }
+      if (/promoted/i.test(s.result || "") && !/not/i.test(s.result || "")) promoted++;
+      if (s.failed && s.failed.length) failCount++;
+      if (s.partial) imp++;
+      if (/\bREG$/i.test(s.session || "")) reg++;
+      if (!s.partial && s.gpa !== null && s.gpa !== "" && !isNaN(Number(s.gpa))){
+        if (topGpa === null || Number(s.gpa) > topGpa){ topGpa = Number(s.gpa); topName = s.name; }
+      }
+    });
+    var passRate = total - errors > 0 ? Math.round(promoted / (total - errors) * 100) : 0;
+    $("metaTotal").textContent = total;
+    $("metaPromoted").textContent = promoted;
+    $("metaFail").textContent = failCount;
+    $("metaImp").textContent = imp;
+    $("statTotal").textContent = total;
+    $("statPromoted").textContent = promoted;
+    $("statFail").textContent = failCount;
+    $("statImp").textContent = imp;
+    $("cntAll").textContent = "(" + total + ")";
+    $("cntPromoted").textContent = "(" + promoted + ")";
+    $("cntFail").textContent = "(" + failCount + ")";
+    $("cntRegular").textContent = "(" + reg + ")";
+    $("cntImp").textContent = "(" + imp + ")";
+    var line = "সর্বোচ্চ GPA: <b>" + (topGpa === null ? "—" : topGpa.toFixed(2) + " (" + esc(topName) + ")") + "</b> &nbsp;•&nbsp; পাসের হার (Promoted): <b>" + passRate + "%</b> &nbsp;•&nbsp; কমপক্ষে এক পেপারে Fail: <b>" + failCount + " জন</b>";
+    if (errors) line += " &nbsp;•&nbsp; তথ্য পাওয়া যায়নি: <b>" + errors + " জন</b>";
+    $("summaryLine").innerHTML = line;
+  }
+
+  function matchesFilter(s){
+    if (activeFilter === "promoted") return /promoted/i.test(s.result || "") && !/not/i.test(s.result || "");
+    if (activeFilter === "fail") return s.failed && s.failed.length > 0;
+    if (activeFilter === "regular") return /\bREG$/i.test(s.session || "");
+    if (activeFilter === "improvement") return !!s.partial;
+    return true;
+  }
+  function matchesQuery(s){
+    if (!query) return true;
+    var q = query.toLowerCase();
+    return String(s.roll).toLowerCase().indexOf(q) !== -1 ||
+           String(s.name || "").toLowerCase().indexOf(q) !== -1;
+  }
+
+  function render(){
+    // Sort: GPA descending; students without GPA go last.
+    var rows = students.filter(function(s){ return matchesFilter(s) && matchesQuery(s); });
+    rows.sort(function(a, b){
+      var ga = (a.gpa === null || a.gpa === "" || isNaN(Number(a.gpa))) ? -1 : Number(a.gpa);
+      var gb = (b.gpa === null || b.gpa === "" || isNaN(Number(b.gpa))) ? -1 : Number(b.gpa);
+      if (gb !== ga) return gb - ga;
+      return String(a.roll).localeCompare(String(b.roll));
+    });
+    // Rank: only full-year students (partial = false) with a GPA, in sorted order.
+    var rank = 0;
+    var tbody = $("tbody");
+    var html = "";
+    rows.forEach(function(s){
+      var rankCell = "—";
+      if (!s.partial && s.gpa !== null && s.gpa !== "" && !isNaN(Number(s.gpa)) && !s.error){
+        rank++;
+        rankCell = String(rank);
+      }
+      var nameCell = esc(s.name || "");
+      if (s.partial) nameCell += '<span class="badge partial">আংশিক</span>';
+      var gpaCell = fmtGpa(s.gpa);
+      if (s.failed && s.failed.length) gpaCell += ' <span class="fail-dot" title="Fail আছে">●</span>';
+      html += '<tr data-roll="' + esc(s.roll) + '">'
+        + '<td class="rank">' + rankCell + '</td>'
+        + '<td class="roll">' + esc(s.roll) + '</td>'
+        + '<td>' + nameCell + '</td>'
+        + '<td class="gpa">' + gpaCell + '</td>'
+        + '<td>' + resultBadge(s.result) + '</td>'
+        + '</tr>';
+    });
+    tbody.innerHTML = html;
+    $("emptyMsg").style.display = rows.length ? "none" : "block";
+    $("resultCount").textContent = rows.length + " জন দেখানো হচ্ছে (মোট " + students.length + " জন)";
+  }
+
+  function openModal(s){
+    $("mName").textContent = s.name || "";
+    $("mRollLine").textContent = "রোল: " + s.roll;
+    $("mReg").textContent = s.reg || "—";
+    $("mSession").textContent = s.session || "—";
+    $("mResult").innerHTML = resultBadge(s.result);
+    $("mGpa").textContent = fmtGpa(s.gpa) + (s.partial ? " (আংশিক — শুধু অংশ নেওয়া পেপারের GPA)" : "");
+    var gh = "";
+    (s.grades || []).forEach(function(g){
+      var cls = isFailGrade(g.grade) ? ' class="fail"' : (isAbsentGrade(g.grade) ? ' class="absent"' : "");
+      gh += '<tr' + cls + '><td>' + esc(g.code) + '</td><td>' + esc(g.grade) + '</td></tr>';
+    });
+    if (!gh) gh = '<tr><td colspan="2">পেপারের গ্রেড পাওয়া যায়নি।</td></tr>';
+    $("mGrades").innerHTML = gh;
+    var foot = "";
+    if (s.failed && s.failed.length){
+      foot = "Fail পেপার: " + s.failed.map(esc).join(", ");
+    } else if (s.error){
+      foot = "এই শিক্ষার্থীর ফলাফল আনা যায়নি (" + esc(s.error) + ")।";
+    } else {
+      foot = "সব পেপারে পাস।";
+    }
+    if (s.notes) foot += (foot ? " | " : "") + "নোট: " + s.notes;
+    $("mFoot").textContent = foot;
+    $("modalBg").classList.add("open");
+  }
+  function closeModal(){ $("modalBg").classList.remove("open"); }
+
+  // Events
+  $("search").addEventListener("input", function(e){ query = e.target.value.trim(); render(); });
+  $("filters").addEventListener("click", function(e){
+    var btn = e.target.closest(".fbtn");
+    if (!btn) return;
+    activeFilter = btn.getAttribute("data-filter");
+    document.querySelectorAll(".fbtn").forEach(function(b){ b.classList.remove("active"); });
+    btn.classList.add("active");
+    render();
+  });
+  $("tbody").addEventListener("click", function(e){
+    var tr = e.target.closest("tr");
+    if (!tr) return;
+    var roll = tr.getAttribute("data-roll");
+    var s = null;
+    students.forEach(function(x){ if (String(x.roll) === roll) s = x; });
+    if (s) openModal(s);
+  });
+  $("modalClose").addEventListener("click", closeModal);
+  $("modalBg").addEventListener("click", function(e){ if (e.target === $("modalBg")) closeModal(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeModal(); });
+
+  // Load data: try results.json first (works over HTTP); fall back to the
+  // data embedded in this page (works when index.html is opened directly
+  // as a file, where fetch() is blocked by the browser).
+  function useData(data){
+    meta = data.meta || {};
+    students = data.students || [];
+    if (meta.sample) $("sampleBanner").style.display = "block";
+    computeStats();
+    render();
+  }
+  function loadEmbedded(){
+    var el = document.getElementById("embedded-data");
+    if (!el) return false;
+    try {
+      var data = JSON.parse(el.textContent);
+      if (data && data.students && data.students.length){ useData(data); return true; }
+    } catch (e) { /* fall through */ }
+    return false;
+  }
+  fetch("results.json")
+    .then(function(r){ if (!r.ok) throw new Error("results.json not found (HTTP " + r.status + ")"); return r.json(); })
+    .then(function(data){ useData(data); })
+    .catch(function(err){
+      if (loadEmbedded()) return;
+      $("summaryLine").textContent = "ফলাফলের তথ্য এখনো লোড হয়নি: " + err.message + " — results.json ফাইলটি app ফোল্ডারে আছে কি না দেখুন।";
+      $("resultCount").textContent = "";
+    });
+})();
+</script>
+</body>
+</html>
