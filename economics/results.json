@@ -4,7 +4,7 @@
   "subject": "Economics (22)",
   "college": "Govt. B.M. College, Barishal (1101)",
   "total": 551,
-  "loaded": 540,
+  "loaded": 551,
   "sample": false,
   "generated": "2026-12-03",
   "source": "result.nu.ac.bd"
@@ -20378,6 +20378,248 @@
    "partial": true,
    "failed": [],
    "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 541,
+   "roll": "5057147",
+   "reg": "23222051191",
+   "name": "MURSHIDA AKTAR SRABONI",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.08,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212201",
+     "grade": "C+"
+    },
+    {
+     "code": "212205",
+     "grade": "B+"
+    },
+    {
+     "code": "212207",
+     "grade": "A-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 542,
+   "roll": "5057148",
+   "reg": "23222051193",
+   "name": "OISHE SOM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212205",
+     "grade": "B+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 543,
+   "roll": "5057149",
+   "reg": "23222051194",
+   "name": "SIAM",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212201",
+     "grade": "C+"
+    },
+    {
+     "code": "212205",
+     "grade": "B+"
+    },
+    {
+     "code": "212207",
+     "grade": "B+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 544,
+   "roll": "5057150",
+   "reg": "23222051195",
+   "name": "SIRAJUM MUNIRA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212205",
+     "grade": "A-"
+    },
+    {
+     "code": "212207",
+     "grade": "A+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 545,
+   "roll": "5057151",
+   "reg": "23222051197",
+   "name": "KAUSHIK CHANDRA SHIL",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 3.12,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212201",
+     "grade": "B-"
+    },
+    {
+     "code": "212207",
+     "grade": "A-"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 546,
+   "roll": "5057152",
+   "reg": "23222051198",
+   "name": "SAKIB HOSEN SOHAN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.88,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212205",
+     "grade": "A-"
+    },
+    {
+     "code": "212207",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 547,
+   "roll": "5057153",
+   "reg": "23222051199",
+   "name": "MUEZ ABDULLAH",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.38,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212205",
+     "grade": "C"
+    },
+    {
+     "code": "212207",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 548,
+   "roll": "5057154",
+   "reg": "23222051200",
+   "name": "MD. ELIAS AHMAD SALIHIN",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.75,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212205",
+     "grade": "C+"
+    },
+    {
+     "code": "212207",
+     "grade": "B"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 549,
+   "roll": "5057155",
+   "reg": "23222051202",
+   "name": "SHUVO CHANDRA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.5,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212205",
+     "grade": "C+"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 550,
+   "roll": "5057156",
+   "reg": "23222051204",
+   "name": "SWEETY AKTER (MIM)",
+   "session": "2023-24/IMP",
+   "result": "Registration not found",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 551,
+   "roll": "5418589",
+   "reg": "18222051917",
+   "name": "RAKIBUL ISLAM",
+   "session": "2018-19/IMP",
+   "result": "Not shown",
+   "gpa": 0.0,
+   "partial": true,
+   "failed": [
+    "212201"
+   ],
+   "grades": [
+    {
+     "code": "212201",
+     "grade": "Fail"
+    }
+   ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
    "error": ""
   }
