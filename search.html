@@ -7,13 +7,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Hind Siliguri', sans-serif; background: #f2f4f7; color: #1c2733; }
   header { background: #0b2a4a; color: #fff; padding: 26px 16px 22px; text-align: center; border-bottom: 4px solid #d4af37; }
   header h1 { font-size: 1.5rem; font-weight: 700; }
   header p { color: #d9e2ec; font-size: .95rem; margin-top: 4px; }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 40px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 40px; }
   .search-box { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
   .search-box label { display: block; font-weight: 600; margin-bottom: 8px; }
   .row { display: flex; gap: 10px; }
@@ -23,29 +24,43 @@
   button:hover { background: #123f6b; }
   .hint { font-size: .88rem; color: #5a6b7a; margin-top: 10px; }
   .status-line { text-align: center; color: #5a6b7a; font-size: .9rem; margin: 14px 0; }
-  .card { background: #fff; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(0,0,0,.08); margin-top: 6px; }
-  .card h2 { font-size: 1.35rem; color: #0b2a4a; }
-  .card .subject { color: #5a6b7a; margin-top: 2px; }
-  .badge { display: inline-block; font-weight: 700; font-size: .95rem; padding: 4px 14px; border-radius: 999px; margin-top: 12px; }
-  .badge.promoted { background: #e3f5e9; color: #137333; }
-  .badge.notpromoted { background: #fdecea; color: #b3261e; }
-  .badge.conditional { background: #fff4d6; color: #8a6d00; }
-  .badge.notshown { background: #eef1f4; color: #5a6b7a; }
-  .gpa { font-size: 2.4rem; font-weight: 700; color: #0b2a4a; margin-top: 10px; }
-  .gpa small { font-size: 1rem; font-weight: 500; color: #5a6b7a; }
-  .partial-note { font-size: .9rem; color: #8a6d00; background: #fff4d6; border-radius: 8px; padding: 8px 12px; margin-top: 10px; }
-  .info { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin-top: 14px; font-size: .98rem; }
-  .info div span { color: #5a6b7a; }
-  .failed { margin-top: 14px; font-size: .98rem; color: #b3261e; }
-  table { width: 100%; border-collapse: collapse; margin-top: 16px; }
-  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e6ebef; font-size: .98rem; }
-  th { background: #f2f4f7; color: #0b2a4a; }
-  td.fail { color: #b3261e; font-weight: 700; }
-  td.absent { color: #8a6d00; font-weight: 700; }
   .notfound { background: #fdecea; color: #b3261e; border-radius: 12px; padding: 18px 20px; margin-top: 6px; font-size: 1.02rem; }
   .back { display: block; text-align: center; margin-top: 22px; color: #0b2a4a; font-weight: 600; text-decoration: none; }
   .back:hover { text-decoration: underline; }
-  @media (max-width: 520px) { .row { flex-direction: column; } button { width: 100%; } .info { grid-template-columns: 1fr; } }
+  /* ---- NU online result sheet ---- */
+  .sheet { background: #fff; border-radius: 6px; box-shadow: 0 2px 14px rgba(0,0,0,.10); padding: 28px 26px 22px; margin-top: 6px; }
+  .sheet-head { display: flex; gap: 16px; align-items: flex-start; }
+  .sheet-head img { width: 62px; height: auto; flex-shrink: 0; }
+  .sheet-head h2 { font-size: 1.45rem; font-weight: 700; color: #12263a; line-height: 1.25; }
+  .sheet-head p { color: #5a6b7a; font-size: 1rem; margin-top: 2px; }
+  .sheet-pill { display: inline-block; margin-top: 12px; font-weight: 700; font-size: .92rem; letter-spacing: .06em; color: #1d4ed8; border: 2px solid #1d4ed8; border-radius: 999px; padding: 6px 22px; }
+  .sheet-rule { height: 3px; background: #1d4ed8; border: none; margin: 18px 0; }
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .info-box { background: #f4f6f8; border-radius: 8px; padding: 10px 14px; }
+  .info-box.wide { grid-column: span 2; }
+  .info-box label { display: block; font-size: .82rem; color: #7a8a99; }
+  .info-box b { font-size: 1.05rem; color: #12263a; }
+  .attempt { color: #1d4ed8; font-weight: 700; font-size: 1.08rem; margin: 18px 0 0; }
+  table.sheet-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  table.sheet-table th { background: #1d4ed8; color: #fff; text-align: left; padding: 10px 12px; font-size: .98rem; }
+  table.sheet-table td { padding: 9px 12px; border-bottom: 1px solid #e6ebef; font-size: .98rem; }
+  table.sheet-table tr:nth-child(even) td { background: #f4f6f8; }
+  td.fail { color: #b3261e; font-weight: 700; }
+  td.absent { color: #8a6d00; font-weight: 700; }
+  .gpa-line { font-weight: 700; font-size: 1.1rem; color: #12263a; margin-top: 16px; }
+  .gpa-line span { margin-right: 22px; }
+  .gpa-note { font-size: .85rem; color: #7a8a99; margin-top: 6px; }
+  .partial-note { font-size: .9rem; color: #8a6d00; background: #fff4d6; border-radius: 8px; padding: 8px 12px; margin-top: 12px; }
+  .qr { text-align: center; margin-top: 22px; padding-top: 16px; border-top: 1px solid #e6ebef; }
+  .qr img, .qr canvas, .qr table { margin: 0 auto; }
+  .qr p { font-size: .9rem; color: #5a6b7a; margin-top: 8px; }
+  .qr a { color: #1d4ed8; text-decoration: none; font-size: .9rem; }
+  @media (max-width: 560px) {
+    .row { flex-direction: column; } button { width: 100%; }
+    .info-grid { grid-template-columns: 1fr; } .info-box.wide { grid-column: span 1; }
+    .sheet { padding: 20px 14px 16px; } .sheet-head h2 { font-size: 1.2rem; }
+    .sheet-head img { width: 48px; }
+  }
 </style>
 </head>
 <body>
@@ -67,8 +82,44 @@
   <a class="back" href="./">← সব বিভাগের ফলাফল দেখুন</a>
 </div>
 <script>
+const SITE_URL = 'https://mhasanm828.github.io/bm-college-results-2025/';
 const byReg = {}, byRoll = {};
 let loadedSubjects = 0, loadedStudents = 0, ready = false;
+
+/* Paper names + credits — ONLY verified from NU official syllabus.
+   Any code not listed here shows title "—" and credit "—". Never guess. */
+const PAPER = {
+  /* Marketing — old syllabus (IMP sheets) */
+  '211501': ['History of the Emergence of Independent Bangladesh', 4],
+  '212301': ['Introduction to Business', 4],
+  '212303': ['Principles of Marketing-I', 4],
+  '212305': ['Financial Accounting', 4],
+  '212307': ['Principles of Management', 4],
+  '212309': ['Introduction to Computer', 4],
+  /* Marketing — new syllabus (REG sheets, new codes) */
+  '8212351': ['Principles of Marketing', 4],
+  '8212353': ['Business Environment and Sustainability', 4],
+  '8212355': ['Introduction to Business', 4],
+  '8212357': ['Business Communication (In English)', 4],
+  '8212359': ['Business Mathematics (In English)', 4],
+  '8212361': ['Microeconomics', 4],
+  /* Economics — old syllabus (IMP sheets) */
+  '212201': ['Basic Microeconomics', 4],
+  '212203': ['Basic Macroeconomics', 4],
+  '212205': ['Basic Mathematics', 4],
+  '212207': ['Basic Statistics', 4],
+  /* Economics — new syllabus (REG sheets, new codes) */
+  '8212251': ['Microeconomics-I', 4],
+  '8212253': ['Macroeconomics-I', 4],
+  '8212255': ['Mathematics for Economist-I', 4],
+  '8212257': ['Statistics for Economist-I', 4],
+  /* Common old papers */
+  '212111': ['Introduction to Social Work', 4],
+  '212109': ['Introduction to Social Work', 4],
+  '212009': ['Introducing Sociology', 4]
+};
+
+function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
 function gradeRows(grades) {
   if (!grades) return '';
@@ -77,45 +128,73 @@ function gradeRows(grades) {
     arr = grades.split(';').filter(Boolean).map(s => { const [code, grade] = s.split(':'); return { code, grade }; });
   }
   return arr.map(g => {
+    const p = PAPER[g.code] || ['—', '—'];
     const cls = g.grade === 'Fail' ? ' class="fail"' : (g.grade === 'Absent' ? ' class="absent"' : '');
-    return '<tr><td>' + g.code + '</td><td' + cls + '>' + g.grade + '</td></tr>';
+    return '<tr><td>' + esc(g.code) + '</td><td>' + esc(p[0]) + '</td><td>' + p[1] + '</td><td' + cls + '>' + esc(g.grade) + '</td></tr>';
   }).join('');
 }
 
-function showResult(s, subject) {
+function showResult(s, subject, college) {
   const el = document.getElementById('result');
   const res = (s.result || '').trim();
   if (res === 'Registration not found' || res === 'ERROR') {
     el.innerHTML = '<div class="notfound">এই রেজিস্ট্রেশন নম্বরের ফলাফল পোর্টালে পাওয়া যায়নি। রেজিস্ট্রেশন নম্বরটি ঠিক আছে কিনা যাচাই করে আবার চেষ্টা করুন।</div>';
     return;
   }
-  let badge = '', badgeClass = 'notshown';
-  if (/not promoted/i.test(res)) { badge = 'Not Promoted'; badgeClass = 'notpromoted'; }
-  else if (/conditional/i.test(res)) { badge = 'Conditional Promoted'; badgeClass = 'conditional'; }
-  else if (/promoted/i.test(res)) { badge = 'Promoted'; badgeClass = 'promoted'; }
-  else { badge = res || 'Not shown'; }
-  const gpaHtml = (s.gpa === null || s.gpa === undefined)
-    ? '<div class="gpa"><small>GPA পাওয়া যায়নি</small></div>'
-    : '<div class="gpa">' + Number(s.gpa).toFixed(2) + ' <small>GPA</small></div>';
+  /* session is "2024-25/REG" etc. */
+  const parts = String(s.session || '').split('/');
+  const sessionYear = parts[0] || '';
+  const typeCode = (parts[1] || '').toUpperCase();
+  const typeName = typeCode === 'IMP' ? 'Improvement' : (typeCode === 'IRR' ? 'Irregular' : 'Regular');
+  /* subject "Marketing (23)" -> "23 — MARKETING" */
+  let subjectLine = subject;
+  const m = String(subject).match(/^(.*)\s*\((\d+)\)\s*$/);
+  if (m) subjectLine = m[2] + ' — ' + m[1].trim().toUpperCase();
+  let statusWord = res, attemptWord = res;
+  if (/not promoted/i.test(res)) { statusWord = 'Not Promoted'; attemptWord = 'NOT PROMOTED'; }
+  else if (/conditional/i.test(res)) { statusWord = 'Conditional Promoted'; attemptWord = 'CONDITIONAL PROMOTED'; }
+  else if (/promoted/i.test(res)) { statusWord = 'Promoted'; attemptWord = 'PROMOTED'; }
+  else if (/reported/i.test(res)) { statusWord = 'Reported'; attemptWord = 'REPORTED'; }
+  else { statusWord = 'Not shown'; attemptWord = 'IMPROVEMENT — PARTIAL RESULT'; }
+  if (s.partial) attemptWord = 'IMPROVEMENT — PARTIAL RESULT';
+  const gpaText = (s.gpa === null || s.gpa === undefined) ? '—' : Number(s.gpa).toFixed(2);
+  const gpaLabel = s.partial ? 'GPA (আংশিক):' : 'GPA:';
   const partial = s.partial
     ? '<div class="partial-note">আংশিক ফলাফল — শুধু ইমপ্রুভমেন্ট পেপারের গ্রেড দেখানো হয়েছে।</div>' : '';
-  const failed = (s.failed && s.failed.length)
-    ? '<div class="failed">অকৃতকার্য পেপার: ' + s.failed.join(', ') + '</div>' : '';
   el.innerHTML =
-    '<div class="card">' +
-    '<h2>' + s.name + '</h2>' +
-    '<p class="subject">' + subject + ' — অনার্স ১ম বর্ষ পরীক্ষা ২০২৫</p>' +
-    '<span class="badge ' + badgeClass + '">' + badge + '</span>' +
-    gpaHtml + partial +
-    '<div class="info">' +
-    '<div><span>পরীক্ষার রোল:</span> ' + s.roll + '</div>' +
-    '<div><span>রেজিস্ট্রেশন:</span> ' + s.reg + '</div>' +
-    '<div><span>সেশন:</span> ' + (s.session || '') + '</div>' +
-    '<div><span>কলেজ:</span> সরকারি ব্রজমোহন কলেজ, বরিশাল (১১০১)</div>' +
-    '</div>' + failed +
-    '<table><tr><th>পেপার কোড</th><th>গ্রেড</th></tr>' + gradeRows(s.grades) + '</table>' +
-    (s.notes ? '<p class="hint" style="margin-top:12px">' + s.notes + '</p>' : '') +
+    '<div class="sheet">' +
+    '<div class="sheet-head"><img src="nu-crest.png" alt="National University crest">' +
+    '<div><h2>National University, Bangladesh</h2>' +
+    '<p>Bachelor Degree (Honours) Examination — 2025</p>' +
+    '<span class="sheet-pill">ONLINE RESULT SHEET</span></div></div>' +
+    '<hr class="sheet-rule">' +
+    '<div class="info-grid">' +
+    '<div class="info-box"><label>Examination Roll</label><b>' + esc(s.roll) + '</b></div>' +
+    '<div class="info-box"><label>Registration No.</label><b>' + esc(s.reg) + '</b></div>' +
+    '<div class="info-box"><label>Session</label><b>' + esc(sessionYear) + '</b></div>' +
+    '<div class="info-box wide"><label>Name of Student</label><b>' + esc(s.name) + '</b></div>' +
+    '<div class="info-box"><label>College</label><b>' + esc(college || '(1101) GOVT. B. M. COLLEGE') + '</b></div>' +
+    '<div class="info-box"><label>Student Type</label><b>' + typeName + '</b></div>' +
+    '<div class="info-box"><label>Subject</label><b>' + esc(subjectLine) + '</b></div>' +
+    '<div class="info-box"><label>Exam Year</label><b>2025</b></div>' +
+    '</div>' +
+    '<p class="attempt">1st Year — Exam 2025 [' + attemptWord + ']</p>' +
+    '<table class="sheet-table"><tr><th>Code</th><th>Course Title</th><th>Credit</th><th>Grade</th></tr>' + gradeRows(s.grades) + '</table>' +
+    '<p class="gpa-line"><span>' + gpaLabel + ' ' + gpaText + '</span><span>Status: ' + esc(statusWord) + '</span></p>' +
+    '<p class="gpa-note">এটি ১ম বর্ষের GPA — CGPA পেতে ৪ বর্ষের ফলাফল লাগবে।</p>' +
+    partial +
+    '<div class="qr"><div id="qrbox"></div>' +
+    '<p>ওয়েবসাইটের লিংক — QR কোড স্ক্যান করুন</p>' +
+    '<a href="' + SITE_URL + '">' + SITE_URL + '</a></div>' +
     '</div>';
+  try {
+    if (typeof qrcode !== 'undefined') {
+      const qr = qrcode(0, 'M');
+      qr.addData(SITE_URL);
+      qr.make();
+      document.getElementById('qrbox').innerHTML = qr.createImgTag(5, 8);
+    }
+  } catch (e) { /* QR optional — the link above still works */ }
 }
 
 function doSearch() {
@@ -128,7 +207,7 @@ function doSearch() {
     el.innerHTML = '<div class="notfound">এই নম্বরের কোনো ফলাফল পাওয়া যায়নি। রেজিস্ট্রেশন নম্বরটি ঠিক আছে কিনা যাচাই করুন — অথবা এই বিভাগের ফলাফল এখনো সাইটে আসেনি।</div>';
     return;
   }
-  showResult(hit.s, hit.subject);
+  showResult(hit.s, hit.subject, hit.college);
 }
 
 async function loadAll() {
@@ -141,7 +220,7 @@ async function loadAll() {
         loadedSubjects++;
         (data.students || []).forEach(s => {
           loadedStudents++;
-          const entry = { s, subject: (data.meta && data.meta.subject) || slug };
+          const entry = { s, subject: (data.meta && data.meta.subject) || slug, college: (data.meta && data.meta.college) || '' };
           if (s.reg) byReg[String(s.reg)] = entry;
           if (s.roll) byRoll[String(s.roll)] = entry;
         });
