@@ -12464,25 +12464,6 @@
   },
   {
    "sl": 278,
-   "roll": "5054679",
-   "reg": "23215049032",
-   "name": "MD. SHAHRIA SOJIB",
-   "session": "2023-24/IMP",
-   "result": "Not shown",
-   "gpa": 2.0,
-   "partial": true,
-   "failed": [],
-   "grades": [
-    {
-     "code": "212111",
-     "grade": "D"
-    }
-   ],
-   "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": ""
-  },
-  {
-   "sl": 279,
    "roll": "5054680",
    "reg": "23215049057",
    "name": "MIZANUR RAHAMAN RISAD",
@@ -12501,7 +12482,7 @@
    "error": ""
   },
   {
-   "sl": 280,
+   "sl": 279,
    "roll": "5054681",
    "reg": "23215049081",
    "name": "MD. RAHAT MIA",
@@ -12520,7 +12501,7 @@
    "error": ""
   },
   {
-   "sl": 281,
+   "sl": 280,
    "roll": "5054682",
    "reg": "23215049088",
    "name": "MUHAMMAD RAFI UDDIN",
@@ -12541,7 +12522,7 @@
    "error": ""
   },
   {
-   "sl": 282,
+   "sl": 281,
    "roll": "5054683",
    "reg": "23215049097",
    "name": "UMME SAIYEDA EMA",
@@ -12564,7 +12545,7 @@
    "error": ""
   },
   {
-   "sl": 283,
+   "sl": 282,
    "roll": "5054684",
    "reg": "23215049104",
    "name": "JAHID HASAN",
@@ -12583,7 +12564,7 @@
    "error": ""
   },
   {
-   "sl": 284,
+   "sl": 283,
    "roll": "5054685",
    "reg": "23215049124",
    "name": "YEASIN ARAFAT",
@@ -12602,7 +12583,7 @@
    "error": ""
   },
   {
-   "sl": 285,
+   "sl": 284,
    "roll": "5054686",
    "reg": "23215049142",
    "name": "MD.LIMON",
@@ -12625,7 +12606,7 @@
    "error": ""
   },
   {
-   "sl": 286,
+   "sl": 285,
    "roll": "5054687",
    "reg": "23215049144",
    "name": "MD. TAMIMUL ISLAM",
@@ -12652,7 +12633,7 @@
    "error": ""
   },
   {
-   "sl": 287,
+   "sl": 286,
    "roll": "5054688",
    "reg": "23215049145",
    "name": "SANTU KARMOKER",
@@ -12675,7 +12656,7 @@
    "error": ""
   },
   {
-   "sl": 288,
+   "sl": 287,
    "roll": "5054689",
    "reg": "23215049156",
    "name": "MST.ISRAT JAHAN MARIA",
@@ -12694,21 +12675,7 @@
    "error": ""
   },
   {
-   "sl": 289,
-   "roll": "5054690",
-   "reg": "23215049159",
-   "name": "MST. AFROZA AKTER BARNA",
-   "session": "2023-24/IMP",
-   "result": "Registration not found",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": ""
-  },
-  {
-   "sl": 290,
+   "sl": 288,
    "roll": "5054691",
    "reg": "23215049160",
    "name": "MD. EMON",
@@ -12729,7 +12696,7 @@
    "error": ""
   },
   {
-   "sl": 291,
+   "sl": 289,
    "roll": "5054692",
    "reg": "23215049164",
    "name": "ISHITA AFRIN",
@@ -12748,7 +12715,7 @@
    "error": ""
   },
   {
-   "sl": 292,
+   "sl": 290,
    "roll": "5054693",
    "reg": "23215049168",
    "name": "BANNA SARKER",
@@ -12771,21 +12738,7 @@
    "error": ""
   },
   {
-   "sl": 293,
-   "roll": "5054694",
-   "reg": "23215049169",
-   "name": "TULI BARAL",
-   "session": "2023-24/IMP",
-   "result": "Registration not found",
-   "gpa": null,
-   "partial": true,
-   "failed": [],
-   "grades": [],
-   "notes": "IMP - improvement papers only; status not shown on sheet",
-   "error": ""
-  },
-  {
-   "sl": 294,
+   "sl": 291,
    "roll": "5054695",
    "reg": "23215049183",
    "name": "SURIA AKTER",
@@ -12808,7 +12761,7 @@
    "error": ""
   },
   {
-   "sl": 295,
+   "sl": 292,
    "roll": "5418585",
    "reg": "24215041833",
    "name": "MD. MONIRUL ISLAM",
@@ -12862,7 +12815,7 @@
    "error": ""
   },
   {
-   "sl": 296,
+   "sl": 293,
    "roll": "5419900",
    "reg": "24215041724",
    "name": "MD. IBRAHIM",
@@ -12915,7 +12868,7 @@
    "error": ""
   },
   {
-   "sl": 297,
+   "sl": 294,
    "roll": "5054634",
    "reg": "19215058143",
    "name": "SETU DEY",
@@ -12934,7 +12887,7 @@
    "error": ""
   },
   {
-   "sl": 298,
+   "sl": 295,
    "roll": "5054647",
    "reg": "21215049930",
    "name": "SHUVAM BHATTA PRANTA",
@@ -12955,7 +12908,7 @@
    "error": ""
   },
   {
-   "sl": 299,
+   "sl": 296,
    "roll": "5054662",
    "reg": "22215050284",
    "name": "FATIMA DOLON",
@@ -12980,7 +12933,7 @@
    "error": ""
   },
   {
-   "sl": 300,
+   "sl": 297,
    "roll": "5054669",
    "reg": "23215048980",
    "name": "RAFID AMIN",
@@ -12995,6 +12948,67 @@
     {
      "code": "212111",
      "grade": "Fail"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 298,
+   "roll": "5054690",
+   "reg": "23215049159",
+   "name": "MST. AFROZA AKTER BARNA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.25,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212111",
+     "grade": "C"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 299,
+   "roll": "5054694",
+   "reg": "23215049169",
+   "name": "TULI BARAL",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": null,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "211505",
+     "grade": "Absent"
+    },
+    {
+     "code": "211509",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "IMP - improvement papers only; status not shown on sheet",
+   "error": ""
+  },
+  {
+   "sl": 300,
+   "roll": "5054679",
+   "reg": "23215049032",
+   "name": "TAMANNA JAHAN ASHA",
+   "session": "2023-24/IMP",
+   "result": "Not shown",
+   "gpa": 2.0,
+   "partial": true,
+   "failed": [],
+   "grades": [
+    {
+     "code": "212111",
+     "grade": "D"
     }
    ],
    "notes": "IMP - improvement papers only; status not shown on sheet",
