@@ -1,0 +1,1223 @@
+{
+ "meta": {
+  "exam": "Honours Part-1 Examination 2025",
+  "subject": "Botany (30)",
+  "college": "Govt. B.M. College, Barishal (1101)",
+  "total": 249,
+  "loaded": 20,
+  "sample": false,
+  "generated": "2026-12-03",
+  "source": "result.nu.ac.bd"
+ },
+ "students": [
+  {
+   "sl": 1,
+   "roll": "5059168",
+   "reg": "24230045379",
+   "name": "MD. SAHEDUZZAMAN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.5,
+   "partial": false,
+   "failed": [
+    "8213055"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212857",
+     "grade": "D"
+    },
+    {
+     "code": "8212858",
+     "grade": "B+"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "Fail"
+    },
+    {
+     "code": "8213056",
+     "grade": "C+"
+    },
+    {
+     "code": "8213157",
+     "grade": "C+"
+    },
+    {
+     "code": "8213158",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 2,
+   "roll": "5059169",
+   "reg": "24230045381",
+   "name": "SOURAV ROY",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.09,
+   "partial": false,
+   "failed": [
+    "8212857",
+    "8213055"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "D"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "C"
+    },
+    {
+     "code": "8213053",
+     "grade": "D"
+    },
+    {
+     "code": "8213055",
+     "grade": "Fail"
+    },
+    {
+     "code": "8213056",
+     "grade": "D"
+    },
+    {
+     "code": "8213157",
+     "grade": "C"
+    },
+    {
+     "code": "8213158",
+     "grade": "B-"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 3,
+   "roll": "5059170",
+   "reg": "24230045382",
+   "name": "KAYED MOHAMMAD ONIK",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.0,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212857",
+     "grade": "B+"
+    },
+    {
+     "code": "8212858",
+     "grade": "A-"
+    },
+    {
+     "code": "8213051",
+     "grade": "B-"
+    },
+    {
+     "code": "8213053",
+     "grade": "B-"
+    },
+    {
+     "code": "8213055",
+     "grade": "C"
+    },
+    {
+     "code": "8213056",
+     "grade": "B"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 4,
+   "roll": "5059171",
+   "reg": "24230045383",
+   "name": "MUNA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.48,
+   "partial": false,
+   "failed": [
+    "8212857"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "C"
+    },
+    {
+     "code": "8213056",
+     "grade": "B"
+    },
+    {
+     "code": "8213157",
+     "grade": "C+"
+    },
+    {
+     "code": "8213158",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 5,
+   "roll": "5059172",
+   "reg": "24230045384",
+   "name": "NUSRAT JAHAN NAZIFA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.93,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212857",
+     "grade": "C+"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "B-"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "B-"
+    },
+    {
+     "code": "8213056",
+     "grade": "A-"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "B-"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 6,
+   "roll": "5059173",
+   "reg": "24230045385",
+   "name": "SUMAIYA AFRIN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.0,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212857",
+     "grade": "D"
+    },
+    {
+     "code": "8212858",
+     "grade": "A+"
+    },
+    {
+     "code": "8213051",
+     "grade": "B"
+    },
+    {
+     "code": "8213053",
+     "grade": "B+"
+    },
+    {
+     "code": "8213055",
+     "grade": "C+"
+    },
+    {
+     "code": "8213056",
+     "grade": "B"
+    },
+    {
+     "code": "8213157",
+     "grade": "B-"
+    },
+    {
+     "code": "8213158",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "A-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 7,
+   "roll": "5059174",
+   "reg": "24230045386",
+   "name": "TASMIA AMIN RUKAIYA",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 2.0,
+   "partial": false,
+   "failed": [
+    "8212857"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "D"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "Absent"
+    },
+    {
+     "code": "8213051",
+     "grade": "B-"
+    },
+    {
+     "code": "8213053",
+     "grade": "D"
+    },
+    {
+     "code": "8213055",
+     "grade": "D"
+    },
+    {
+     "code": "8213056",
+     "grade": "Absent"
+    },
+    {
+     "code": "8213157",
+     "grade": "C"
+    },
+    {
+     "code": "8213158",
+     "grade": "Absent"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8212858,8213056,8213158,8216652",
+   "error": ""
+  },
+  {
+   "sl": 8,
+   "roll": "5059175",
+   "reg": "24230045387",
+   "name": "SADIA NOWRIN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.3,
+   "partial": false,
+   "failed": [
+    "8212857",
+    "8213053"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "Fail"
+    },
+    {
+     "code": "8213055",
+     "grade": "C"
+    },
+    {
+     "code": "8213056",
+     "grade": "B"
+    },
+    {
+     "code": "8213157",
+     "grade": "D"
+    },
+    {
+     "code": "8213158",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 9,
+   "roll": "5059176",
+   "reg": "24230045388",
+   "name": "ROHIT GHOSH",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.68,
+   "partial": false,
+   "failed": [
+    "8212857"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "B+"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "D"
+    },
+    {
+     "code": "8213056",
+     "grade": "A"
+    },
+    {
+     "code": "8213157",
+     "grade": "C"
+    },
+    {
+     "code": "8213158",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "A-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 10,
+   "roll": "5059177",
+   "reg": "24230045389",
+   "name": "MST. TANZILA AKTER POLY",
+   "session": "2024-25/REG",
+   "result": "Not Promoted",
+   "gpa": 2.04,
+   "partial": false,
+   "failed": [
+    "8213055"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212857",
+     "grade": "D"
+    },
+    {
+     "code": "8212858",
+     "grade": "Absent"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "Fail"
+    },
+    {
+     "code": "8213056",
+     "grade": "Absent"
+    },
+    {
+     "code": "8213157",
+     "grade": "C+"
+    },
+    {
+     "code": "8213158",
+     "grade": "Absent"
+    },
+    {
+     "code": "8216651",
+     "grade": "C+"
+    },
+    {
+     "code": "8216652",
+     "grade": "Absent"
+    }
+   ],
+   "notes": "Absent: 8212858,8213056,8213158,8216652",
+   "error": ""
+  },
+  {
+   "sl": 11,
+   "roll": "5059178",
+   "reg": "24230045390",
+   "name": "ACHOL HASAN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 3.39,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B"
+    },
+    {
+     "code": "8212857",
+     "grade": "B"
+    },
+    {
+     "code": "8212858",
+     "grade": "A-"
+    },
+    {
+     "code": "8213051",
+     "grade": "B"
+    },
+    {
+     "code": "8213053",
+     "grade": "B"
+    },
+    {
+     "code": "8213055",
+     "grade": "B"
+    },
+    {
+     "code": "8213056",
+     "grade": "A+"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "A+"
+    },
+    {
+     "code": "8216651",
+     "grade": "A"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 12,
+   "roll": "5059179",
+   "reg": "24230045391",
+   "name": "TASIN JAHAN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.93,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212857",
+     "grade": "C"
+    },
+    {
+     "code": "8212858",
+     "grade": "B+"
+    },
+    {
+     "code": "8213051",
+     "grade": "B-"
+    },
+    {
+     "code": "8213053",
+     "grade": "B-"
+    },
+    {
+     "code": "8213055",
+     "grade": "C+"
+    },
+    {
+     "code": "8213056",
+     "grade": "B+"
+    },
+    {
+     "code": "8213157",
+     "grade": "C+"
+    },
+    {
+     "code": "8213158",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 13,
+   "roll": "5059180",
+   "reg": "24230045392",
+   "name": "MD. MUSTAKIM",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.45,
+   "partial": false,
+   "failed": [
+    "8213055"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "B-"
+    },
+    {
+     "code": "8212857",
+     "grade": "D"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "Fail"
+    },
+    {
+     "code": "8213056",
+     "grade": "C+"
+    },
+    {
+     "code": "8213157",
+     "grade": "C"
+    },
+    {
+     "code": "8213158",
+     "grade": "C"
+    },
+    {
+     "code": "8216651",
+     "grade": "B+"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 14,
+   "roll": "5059181",
+   "reg": "24230045393",
+   "name": "SANJID TAHSAN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.59,
+   "partial": false,
+   "failed": [
+    "8212857"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "B+"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "D"
+    },
+    {
+     "code": "8213056",
+     "grade": "A"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "C"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 15,
+   "roll": "5059182",
+   "reg": "24230045394",
+   "name": "MST. NAJNUR",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.89,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212857",
+     "grade": "B-"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "B-"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "C"
+    },
+    {
+     "code": "8213056",
+     "grade": "B+"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 16,
+   "roll": "5059183",
+   "reg": "24230045395",
+   "name": "MEHERIN AFROZ MOHONA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.95,
+   "partial": false,
+   "failed": [],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212857",
+     "grade": "D"
+    },
+    {
+     "code": "8212858",
+     "grade": "B+"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "B-"
+    },
+    {
+     "code": "8213055",
+     "grade": "C+"
+    },
+    {
+     "code": "8213056",
+     "grade": "A"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "B+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 17,
+   "roll": "5059184",
+   "reg": "24230045396",
+   "name": "LEZA AHMED URMI",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.61,
+   "partial": false,
+   "failed": [
+    "8212857"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "A+"
+    },
+    {
+     "code": "8213051",
+     "grade": "C"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "C"
+    },
+    {
+     "code": "8213056",
+     "grade": "B+"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "C+"
+    },
+    {
+     "code": "8216651",
+     "grade": "B-"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 18,
+   "roll": "5059185",
+   "reg": "24230045397",
+   "name": "MUHIBBULLAH",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.39,
+   "partial": false,
+   "failed": [
+    "8212857"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "C+"
+    },
+    {
+     "code": "8213053",
+     "grade": "D"
+    },
+    {
+     "code": "8213055",
+     "grade": "D"
+    },
+    {
+     "code": "8213056",
+     "grade": "C"
+    },
+    {
+     "code": "8213157",
+     "grade": "B-"
+    },
+    {
+     "code": "8213158",
+     "grade": "C"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 19,
+   "roll": "5059186",
+   "reg": "24230045398",
+   "name": "ISRAT JAHAN",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.36,
+   "partial": false,
+   "failed": [
+    "8212857",
+    "8213055"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C+"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "B"
+    },
+    {
+     "code": "8213051",
+     "grade": "B-"
+    },
+    {
+     "code": "8213053",
+     "grade": "C+"
+    },
+    {
+     "code": "8213055",
+     "grade": "Fail"
+    },
+    {
+     "code": "8213056",
+     "grade": "C"
+    },
+    {
+     "code": "8213157",
+     "grade": "B"
+    },
+    {
+     "code": "8213158",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  },
+  {
+   "sl": 20,
+   "roll": "5059187",
+   "reg": "24230045399",
+   "name": "MUSHFIKA MEHENAJ LOPA",
+   "session": "2024-25/REG",
+   "result": "Promoted",
+   "gpa": 2.84,
+   "partial": false,
+   "failed": [
+    "8212857"
+   ],
+   "grades": [
+    {
+     "code": "8211571",
+     "grade": "C"
+    },
+    {
+     "code": "8212857",
+     "grade": "Fail"
+    },
+    {
+     "code": "8212858",
+     "grade": "A+"
+    },
+    {
+     "code": "8213051",
+     "grade": "B-"
+    },
+    {
+     "code": "8213053",
+     "grade": "B"
+    },
+    {
+     "code": "8213055",
+     "grade": "C+"
+    },
+    {
+     "code": "8213056",
+     "grade": "B+"
+    },
+    {
+     "code": "8213157",
+     "grade": "A-"
+    },
+    {
+     "code": "8213158",
+     "grade": "B"
+    },
+    {
+     "code": "8216651",
+     "grade": "B"
+    },
+    {
+     "code": "8216652",
+     "grade": "A+"
+    }
+   ],
+   "notes": "",
+   "error": ""
+  }
+ ]
+}
