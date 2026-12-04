@@ -150,7 +150,7 @@
     <div id="emptyMsg">কোনো ফলাফল পাওয়া যায়নি। অন্য রোল বা নাম দিয়ে চেষ্টা করুন।</div>
   </div>
 
-  <p class="note"><b>মেধাক্রম</b> শুধু পূর্ণ বর্ষের পরীক্ষার্থীদের (Regular / Irregular) GPA অনুযায়ী। <b>আংশিক</b> চিহ্নিত GPA শুধু ঐ পরীক্ষার্থী যে পেপারগুলোতে অংশ নিয়েছে তার উপর ভিত্তি করে — পূর্ণ বর্ষের GPA-এর সাথে তুলনীয় নয়, তাই তাদের মেধাক্রম দেওয়া হয়নি। কোনো সারিতে ক্লিক করলে পূর্ণ বিবরণ দেখা যাবে।</p>
+  <p class="note"><b>মেধাক্রম</b> শুধু পূর্ণ বর্ষের পরীক্ষার্থীদের (Regular / Irregular) মধ্যে যাদের সব পেপারে পাস আছে, তাদের GPA অনুযায়ী। <b>আংশিক</b> চিহ্নিত GPA শুধু ঐ পরীক্ষার্থী যে পেপারগুলোতে অংশ নিয়েছে তার উপর ভিত্তি করে — পূর্ণ বর্ষের GPA-এর সাথে তুলনীয় নয়, তাই তাদের মেধাক্রম দেওয়া হয়নি। কোনো পেপারে Fail বা Absent থাকলেও মেধাক্রম দেওয়া হয়নি — তারা ইমপ্রুভমেন্ট দিয়ে পাস করার পর CGPA পাবে। কোনো সারিতে ক্লিক করলে পূর্ণ বিবরণ দেখা যাবে।</p>
 
   <footer>
     <p>তথ্যসূত্র: জাতীয় বিশ্ববিদ্যালয়ের ফলাফল পোর্টাল (result.nu.ac.bd) — Honours 1st Year, Exam 2025। GPA: NU গ্রেড পয়েন্ট অনুযায়ী (A+ 4.00, A 3.75, A- 3.50, B+ 3.25, B 3.00, B- 2.75, C+ 2.50, C 2.25, D 2.00, F 0.00), প্রতিটি পেপারে সমান ক্রেডিট ধরে।</p>
@@ -192,7 +192,7 @@
   "total": 268,
   "loaded": 268,
   "sample": false,
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "source": "result.nu.ac.bd"
  },
  "students": [
@@ -12553,6 +12553,16 @@
   function isAbsentGrade(gr){
     return String(gr).toLowerCase() === "absent";
   }
+  // Incomplete result: any Fail paper, or any Absent paper (partial GPA).
+  // Such students are not ranked; their CGPA comes after clearing via improvement.
+  function hasIncomplete(s){
+    if (s.failed && s.failed.length) return true;
+    var gs = s.grades || [];
+    for (var i = 0; i < gs.length; i++){
+      if (isAbsentGrade(gs[i].grade)) return true;
+    }
+    return false;
+  }
   function resultBadge(s){
     if (!s) return '<span class="badge other">তথ্য পাওয়া যায়নি</span>';
     var st = String(s);
@@ -12576,7 +12586,7 @@
       if (s.failed && s.failed.length) failCount++;
       if (s.partial) imp++;
       if (/\bREG$/i.test(s.session || "")) reg++;
-      if (!s.partial && s.gpa !== null && s.gpa !== "" && !isNaN(Number(s.gpa))){
+      if (!s.partial && !hasIncomplete(s) && s.gpa !== null && s.gpa !== "" && !isNaN(Number(s.gpa))){
         if (topGpa === null || Number(s.gpa) > topGpa){ topGpa = Number(s.gpa); topName = s.name; }
       }
     });
@@ -12622,13 +12632,14 @@
       if (gb !== ga) return gb - ga;
       return String(a.roll).localeCompare(String(b.roll));
     });
-    // Rank: only full-year students (partial = false) with a GPA, in sorted order.
+    // Rank: only full-year students (partial = false) with a GPA and no
+    // Fail/Absent paper, in sorted order.
     var rank = 0;
     var tbody = $("tbody");
     var html = "";
     rows.forEach(function(s){
       var rankCell = "—";
-      if (!s.partial && s.gpa !== null && s.gpa !== "" && !isNaN(Number(s.gpa)) && !s.error){
+      if (!s.partial && !hasIncomplete(s) && s.gpa !== null && s.gpa !== "" && !isNaN(Number(s.gpa)) && !s.error){
         rank++;
         rankCell = String(rank);
       }
