@@ -30,6 +30,10 @@ gtag('config', 'G-DHMETJ4J8J');
   .dept-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
   .dept-btns button{font-family:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--border);border-radius:20px;background:#fff;cursor:pointer}
   .dept-btns button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .filters button{font-family:inherit;font-size:.92rem;padding:8px 14px;border:1px solid var(--border);border-radius:20px;background:#f8fafc;cursor:pointer}
+  .filters button b{font-weight:700}
+  .filters button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
   .stat{background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center}
   .stat b{display:block;font-size:1.25rem}
@@ -77,6 +81,7 @@ gtag('config', 'G-DHMETJ4J8J');
       <div class="stat"><b id="stPromoted">—</b><span>Promoted</span></div>
       <div class="stat"><b id="stNotProm">—</b><span>Not Promoted</span></div>
     </div>
+    <div class="filters" id="filters"></div>
     <div style="overflow-x:auto">
     <table>
       <thead><tr>
@@ -104,18 +109,53 @@ function gradeChip(pair){
   var cls = g === "Fail" ? "f" : (g === "Absent" ? "a" : "");
   return '<span class="paper">' + esc(code) + ': <b class="' + cls + '">' + esc(g) + '</b></span>';
 }
+var curFilter = "all";
+function matchFilter(r){
+  if(curFilter === "all") return true;
+  if(curFilter === "promoted") return r[5] === "P";
+  if(curFilter === "fail") return r[4].indexOf(":Fail") !== -1;
+  if(curFilter === "regular") return r[7] === "REG";
+  if(curFilter === "improvement") return r[7] === "IMP";
+  return true;
+}
+function renderFilters(d){
+  var counts = {
+    all: d.students.length,
+    promoted: 0, fail: 0, regular: 0, improvement: 0
+  };
+  d.students.forEach(function(r){
+    if(r[5] === "P") counts.promoted++;
+    if(r[4].indexOf(":Fail") !== -1) counts.fail++;
+    if(r[7] === "REG") counts.regular++;
+    if(r[7] === "IMP") counts.improvement++;
+  });
+  var labels = {all:"সবাই", promoted:"Promoted", fail:"Fail আছে", regular:"Regular", improvement:"Improvement"};
+  var html = "";
+  Object.keys(labels).forEach(function(k){
+    html += '<button data-f="' + k + '" class="' + (curFilter === k ? "active" : "") + '">' + labels[k] + ' (<b>' + bn(counts[k]) + '</b>)</button>';
+  });
+  var box = document.getElementById("filters");
+  box.innerHTML = html;
+  box.querySelectorAll("button").forEach(function(b){
+    b.onclick = function(){ curFilter = b.dataset.f; render(currentDept); };
+  });
+}
+var currentDept = "marketing";
 function render(slug){
   var d = DATA.departments[slug];
   if(!d) return;
+  currentDept = slug;
   document.getElementById("deptCard").style.display = "block";
   document.getElementById("deptTitle").textContent = d.bn + " (" + d.en + ") — মেরিট লিস্ট";
   document.getElementById("stTotal").textContent = bn(d.total);
   document.getElementById("stRanked").textContent = bn(d.ranked);
   document.getElementById("stPromoted").textContent = bn(d.promoted);
   document.getElementById("stNotProm").textContent = bn(d.not_promoted);
+  renderFilters(d);
   var rows = "";
   var impShown = false;
   d.students.forEach(function(r){
+    if(!matchFilter(r)) return;
     if(r[6] === 1 && !impShown){
       impShown = true;
       rows += "<tr class='imp-div'><td colspan='6'>Improvement পরীক্ষার্থী</td></tr>";
@@ -164,10 +204,10 @@ function init(){
       var d = j.departments[slug];
       var b = document.createElement("button");
       b.textContent = d.bn; b.dataset.slug = slug;
-      b.onclick = function(){ render(slug); };
+      b.onclick = function(){ curFilter = "all"; render(slug); };
       btns.appendChild(b);
     });
-    sel.onchange = function(){ render(sel.value); };
+    sel.onchange = function(){ curFilter = "all"; render(sel.value); };
     var params = new URLSearchParams(location.search);
     var dept = params.get("dept");
     if(dept && j.departments[dept]) render(dept);
