@@ -112,7 +112,7 @@ function gradeChip(pair){
 var curFilter = "all";
 function matchFilter(r){
   if(curFilter === "all") return true;
-  if(curFilter === "promoted") return r[5] === "P";
+  if(curFilter === "promoted") return r[5] === "P" || r[5] === "CP";
   if(curFilter === "fail") return r[4].indexOf(":Fail") !== -1;
   if(curFilter === "regular") return r[7] === "REG";
   if(curFilter === "improvement") return r[7] === "IMP";
@@ -124,7 +124,7 @@ function renderFilters(d){
     promoted: 0, fail: 0, regular: 0, improvement: 0
   };
   d.students.forEach(function(r){
-    if(r[5] === "P") counts.promoted++;
+    if(r[5] === "P" || r[5] === "CP") counts.promoted++;
     if(r[4].indexOf(":Fail") !== -1) counts.fail++;
     if(r[7] === "REG") counts.regular++;
     if(r[7] === "IMP") counts.improvement++;
