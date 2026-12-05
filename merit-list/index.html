@@ -85,7 +85,7 @@ gtag('config', 'G-DHMETJ4J8J');
     </table>
     </div>
     <div class="legend" id="legend"></div>
-    <p class="note">GPA কলামে F = Fail, Ab = Absent। যেমন “2F 1Ab” মানে ২টি বিষয়ে Fail ও ১টি বিষয়ে Absent। মেরিট র‍্যাংক শুধু তাদেরই দেওয়া হয়েছে যাদের সব পেপারে পাস আছে।</p>
+    <p class="note">GPA কলামে F = Fail, Ab = Absent। যেমন “2F 1Ab” মানে ২টি বিষয়ে Fail ও ১টি বিষয়ে Absent। মেরিট র‍্যাংক শুধু তাদেরই দেওয়া হয়েছে যাদের সব পেপারে পাস আছে। “—” মানে Improvement (আংশিক) পরীক্ষার্থী — এদের Promoted/Not Promoted দেখানো হয় না।</p>
   </div>
   <footer>
     <p>সকল তথ্য জাতীয় বিশ্ববিদ্যালয়ের অফিসিয়াল ওয়েবসাইট <a href="https://result.nu.ac.bd/" target="_blank" rel="noopener">result.nu.ac.bd</a> থেকে নেওয়া।</p>
@@ -118,7 +118,11 @@ function render(slug){
     var gpaHtml = (gpa === "—") ? "—" : ((/F|Ab/.test(gpa)) ? '<span class="fail">' + esc(gpa) + '</span>' : esc(gpa));
     var papers = r[4] ? r[4].split(";").map(gradeChip).join(" ") : "—";
     var badge = r[5] === "P" ? '<span class="badge p">Promoted</span>'
-      : (r[5] === "NP" ? '<span class="badge np">Not Promoted</span>' : '<span class="badge w">Withheld</span>');
+      : (r[5] === "NP" ? '<span class="badge np">Not Promoted</span>'
+      : (r[5] === "W" ? '<span class="badge w">Withheld</span>'
+      : (r[5] === "CP" ? '<span class="badge w">Conditional Promoted</span>'
+      : (r[5] === "R" ? '<span class="badge w">Reported</span>'
+      : '<span class="badge w">—</span>'))));
     return "<tr><td class='rank'>" + rank + "</td><td class='roll'>" + esc(r[1]) + "</td><td>" + esc(r[2]) + "</td><td class='gpa'>" + gpaHtml + "</td><td>" + papers + "</td><td>" + badge + "</td></tr>";
   }).join("");
   document.getElementById("tbody").innerHTML = rows;
